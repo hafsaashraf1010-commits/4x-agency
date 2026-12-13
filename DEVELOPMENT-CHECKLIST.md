@@ -84,4 +84,4 @@ The build opens every page in headless Edge and saves the finished HTML into `do
 - ✅ Form service connected (FormSubmit)
 - ✅ Schema markup, canonical links, link previews, sitemap, robots.txt, llms.txt, 404 page
 - ⬜ Verify the site in Google Search Console and Bing Webmaster Tools, then submit `sitemap.xml`
-- ⬜ Service area (city/country) for the organization schema
+- ✅ Service area: Worldwide (`areaServed` in `site.js`)

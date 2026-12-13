@@ -66,6 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
     description: s.description || s.summary,
     url,
     provider: { '@id': ORG },
+    ...(CFG.areaServed ? { areaServed: CFG.areaServed } : {}),
   });
   const sameAs = [CFG.instagram, CFG.linkedin, CFG.facebook].filter(Boolean);
 
@@ -88,6 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
   };
   if (sameAs.length) organization.sameAs = sameAs;
+  if (CFG.areaServed) organization.areaServed = CFG.areaServed;
   if (CFG.email) organization.email = CFG.email;
   if (CFG.phone) organization.telephone = CFG.phone;
   if (CFG.email || CFG.phone) {
@@ -186,6 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
       serviceType: 'Business and digital marketing consultation',
       url: pageUrl,
       provider: { '@id': ORG },
+      ...(CFG.areaServed ? { areaServed: CFG.areaServed } : {}),
       offers: C.PACKAGES.map((p) => {
         const amount = Number(String(p.price).replace(/[^\d.]/g, ''));
         const currency = (String(p.price).match(/[A-Z]{3}/) || [])[0];
