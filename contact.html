@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Favicon & app icons (official 4X Agency logo) -->
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/brand/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#0D0907" />
+  <title>Contact Us — 4X Agency</title>
+  <meta name="description" content="Contact 4X Agency about performance marketing, social media, websites, personal branding, content, design, growth consulting or our courses." />
+
+  <script src="site.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="motion.css" />
+</head>
+
+<body class="min-h-screen overflow-x-hidden bg-night font-display text-snow antialiased">
+
+  <!-- Animated background -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0">
+    <div data-depth="40" class="absolute inset-0"><div class="absolute -top-32 -left-32 size-[32rem] rounded-full bg-wine/60 blur-3xl animate-float motion-reduce:animate-none"></div></div>
+    <div data-depth="-30" class="absolute inset-0"><div class="absolute -right-40 -bottom-40 size-[36rem] rounded-full bg-slate/40 blur-3xl animate-float-2 motion-reduce:animate-none"></div></div>
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#58707A14_1px,transparent_1px),linear-gradient(to_bottom,#58707A14_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]"></div>
+  </div>
+
+  <script>SITE.header()</script>
+
+  <main class="relative z-10 mx-auto max-w-6xl px-6 pt-36 pb-24">
+
+    <!-- ============ INTRO ============ -->
+    <section class="text-center">
+      <script>SITE.writeBadge('Contact Us', 0, 'animate-fade motion-reduce:animate-none')</script>
+      <h1 data-split data-split-delay="0.15" class="mt-8 text-5xl font-black tracking-tight sm:text-7xl">Let’s talk growth</h1>
+      <div data-draw style="--draw-delay: 0.6s" class="mx-auto mt-6 h-1 w-24 rounded-full bg-gradient-to-r from-wine to-slate"></div>
+      <p class="mx-auto mt-8 max-w-xl text-lg text-snow/70 animate-fade [animation-delay:500ms] motion-reduce:animate-none">
+        Tell us about your business, your goals or the course you’re interested in, and we’ll get back to you.
+      </p>
+    </section>
+
+    <div class="mt-16 grid items-start gap-8 lg:grid-cols-[1fr_1.6fr]">
+
+      <!-- ============ DETAILS ============ -->
+      <aside data-stack data-spotlight class="rounded-3xl border border-slate/30 bg-ink/70 p-8 backdrop-blur-xl sm:p-10">
+        <script>SITE.writeBadge('Direct contact', 1, 'mb-6')</script>
+        <h2 class="text-2xl font-black tracking-tight">Reach us directly</h2>
+        <div class="mt-6"><script>SITE.contactDetails()</script></div>
+      </aside>
+
+      <!-- ============ FORM ============ -->
+      <section data-stack data-spotlight aria-labelledby="form-title" class="rounded-3xl border border-slate/30 bg-ink/70 p-8 backdrop-blur-xl sm:p-10">
+        <h2 id="form-title" data-split class="text-2xl font-black tracking-tight sm:text-3xl">Send an inquiry</h2>
+
+        <form id="contact-form" data-subject="New inquiry — Contact page" data-stagger class="mt-8 grid gap-5 sm:grid-cols-2" novalidate onsubmit="return false">
+          <div class="sm:col-span-2">
+            <label for="name" class="mb-1.5 block text-sm font-medium text-snow/80">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your full name" class="field" />
+            <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="name"></p>
+          </div>
+
+          <div>
+            <label for="email" class="mb-1.5 block text-sm font-medium text-snow/80">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" class="field" />
+            <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="email"></p>
+          </div>
+
+          <div>
+            <label for="phone" class="mb-1.5 block text-sm font-medium text-snow/80">Phone number</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+92 300 1234567" class="field" />
+            <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="phone"></p>
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="service" class="mb-1.5 block text-sm font-medium text-snow/80">Service required</label>
+            <div class="relative">
+              <select id="service" name="service" required class="field appearance-none pr-10 invalid:text-slate">
+                <option value="" disabled selected>Choose a service…</option>
+                <optgroup label="Agency services">
+                  <option>Performance Marketing</option>
+                  <option>Social Media Management</option>
+                  <option>Website Development</option>
+                  <option>Personal Branding</option>
+                  <option>Content Creation</option>
+                  <option>Content Marketing</option>
+                  <option>Creative &amp; Design Solutions</option>
+                  <option>Business &amp; Growth Consulting</option>
+                </optgroup>
+                <optgroup label="Courses & learning">
+                  <option>Digital Marketing Course</option>
+                  <option>E-commerce &amp; Online Business Course</option>
+                  <option>Personal Branding Course</option>
+                  <option>Content Creation &amp; Storytelling Course</option>
+                  <option>Freelancing &amp; Digital Skills</option>
+                </optgroup>
+                <option>Something else</option>
+              </select>
+              <span aria-hidden="true" class="pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 text-slate">▾</span>
+            </div>
+            <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="service"></p>
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="message" class="mb-1.5 block text-sm font-medium text-snow/80">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your goals…" class="field resize-y"></textarea>
+            <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="message"></p>
+          </div>
+
+          <button type="submit" data-magnetic
+                  class="group relative mt-2 inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-wine px-8 py-3.5 font-semibold text-snow shadow-lg shadow-wine/30 transition duration-300 hover:shadow-xl hover:shadow-wine/50 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-snow sm:col-span-2">
+            <span class="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-snow/25 to-transparent transition-transform duration-700 group-hover:translate-x-full"></span>
+            <span class="relative" data-label>Send inquiry</span>
+            <span class="relative transition-transform duration-300 group-hover:translate-x-1">→</span>
+          </button>
+        </form>
+
+        <div data-form-status role="status" aria-live="polite" hidden></div>
+      </section>
+    </div>
+  </main>
+
+  <script>SITE.footer()</script>
+  <script src="motion.js"></script>
+  <script>SITE.initForm(document.getElementById('contact-form'))</script>
+</body>
+</html>

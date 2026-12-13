@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Favicon & app icons (official 4X Agency logo) -->
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/brand/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#0D0907" />
+  <title>One-to-One Consultation & Mentorship — 4X Agency</title>
+  <meta name="description" content="Book a personalized one-to-one consultation with 4X Agency: 30 minutes for PKR 2,000 or 60 minutes for PKR 3,000. Practical guidance and strategic direction for your goals." />
+  <script src="site.js"></script>
+  <script src="content.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="motion.css" />
+</head>
+<body class="min-h-screen overflow-x-hidden bg-night font-display text-snow antialiased">
+  <script>R.background()</script>
+  <script>SITE.header()</script>
+
+  <main class="relative z-10">
+    <script>R.intro({
+      eyebrow: 'Consultation',
+      title: 'One-to-One Consultation & Mentorship',
+      intro: 'Get personalized guidance, practical insights, and strategic direction based on your business goals, challenges, and current situation. This is a personalized one-to-one session, not a generic consultation.',
+      actions: R.btn('#packages', 'Choose a package', '↓')
+    })</script>
+
+    <!-- ============ PACKAGES ============ -->
+    <section id="packages" class="scroll-mt-24 py-16">
+      <script>R.head({ eyebrow: 'Packages', title: 'Choose your session' })</script>
+      <script>R.packages({ onPage: true })</script>
+    </section>
+
+    <!-- ============ BOOKING & PAYMENT (opens when a package is chosen) ============ -->
+    <section id="booking" data-booking hidden aria-labelledby="booking-title" class="mx-auto max-w-4xl scroll-mt-24 px-6 py-16">
+      <div class="rounded-3xl border border-slate/30 bg-ink/70 p-6 backdrop-blur-xl sm:p-10">
+        <p class="text-xs font-medium tracking-[0.25em] text-slate uppercase">Booking & payment</p>
+        <h2 id="booking-title" class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Book your session</h2>
+
+        <!-- Selected package summary -->
+        <div class="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-wine/60 bg-wine/15 p-5" aria-live="polite">
+          <div>
+            <p class="text-xs tracking-[0.2em] text-slate uppercase">Selected package</p>
+            <p class="mt-1 text-xl font-bold" data-summary-name>—</p>
+          </div>
+          <dl class="flex gap-8">
+            <div><dt class="text-xs tracking-[0.2em] text-slate uppercase">Duration</dt><dd class="mt-1 text-lg font-bold" data-summary-duration>—</dd></div>
+            <div><dt class="text-xs tracking-[0.2em] text-slate uppercase">Price</dt><dd class="mt-1 text-lg font-bold" data-summary-price>—</dd></div>
+          </dl>
+        </div>
+
+        <!-- onsubmit="return false": the browser never sends this form itself (so details never end up in the address bar);
+             booking.js handles sending. -->
+        <form id="booking-form" class="mt-10 space-y-14" novalidate onsubmit="return false">
+          <!-- spam trap: hidden from people; bots that fill it are ignored by FormSubmit -->
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
+
+          <!-- 1. Details -->
+          <fieldset>
+            <legend class="flex items-center gap-3 text-xl font-bold">
+              <span class="grid size-9 place-items-center rounded-full bg-gradient-to-br from-wine to-slate text-sm font-black">1</span>
+              Your details
+            </legend>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+              <div class="sm:col-span-2">
+                <label for="b-name" class="mb-1.5 block text-sm font-medium text-snow/80">Full name</label>
+                <input id="b-name" name="name" type="text" autocomplete="name" required placeholder="Your full name" class="field" />
+                <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="name"></p>
+              </div>
+              <div>
+                <label for="b-email" class="mb-1.5 block text-sm font-medium text-snow/80">Email address</label>
+                <input id="b-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" class="field" />
+                <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="email"></p>
+              </div>
+              <div>
+                <label for="b-phone" class="mb-1.5 block text-sm font-medium text-snow/80">WhatsApp / phone number</label>
+                <input id="b-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+92 300 1234567" class="field" />
+                <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="phone"></p>
+              </div>
+              <div class="sm:col-span-2">
+                <label for="b-package" class="mb-1.5 block text-sm font-medium text-snow/80">Consultation package</label>
+                <div class="relative">
+                  <select id="b-package" name="package" required class="field appearance-none pr-10 invalid:text-slate">
+                    <option value="" disabled selected>Choose a package…</option>
+                  </select>
+                  <span aria-hidden="true" class="pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 text-slate">▾</span>
+                </div>
+                <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="package"></p>
+              </div>
+              <div class="sm:col-span-2">
+                <label for="b-message" class="mb-1.5 block text-sm font-medium text-snow/80">What would you like to discuss?</label>
+                <textarea id="b-message" name="message" rows="5" required placeholder="Briefly describe your problem, goals or what you’d like guidance on…" class="field resize-y"></textarea>
+                <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="message"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- 2. Payment details -->
+          <fieldset>
+            <legend class="flex items-center gap-3 text-xl font-bold">
+              <span class="grid size-9 place-items-center rounded-full bg-gradient-to-br from-wine to-slate text-sm font-black">2</span>
+              Payment details
+            </legend>
+            <p class="mt-3 text-snow/70">Pay <strong class="text-snow" data-summary-price>the package price</strong> using either method below.</p>
+            <div class="mt-6"><script>R.paymentCards()</script></div>
+          </fieldset>
+
+          <!-- 3. Payment proof -->
+          <fieldset>
+            <legend class="flex items-center gap-3 text-xl font-bold">
+              <span class="grid size-9 place-items-center rounded-full bg-gradient-to-br from-wine to-slate text-sm font-black">3</span>
+              Upload Your Payment Screenshot
+            </legend>
+
+            <ol class="mt-6 divide-y divide-slate/20 rounded-2xl border border-slate/30 bg-night/50">
+              <li class="flex items-center gap-4 px-5 py-3.5"><span class="w-7 shrink-0 font-black text-slate">01</span>Select your consultation package.</li>
+              <li class="flex items-center gap-4 px-5 py-3.5"><span class="w-7 shrink-0 font-black text-slate">02</span>Complete the payment using one of the provided payment methods.</li>
+              <li class="flex items-center gap-4 px-5 py-3.5"><span class="w-7 shrink-0 font-black text-slate">03</span>Take a screenshot of your successful transaction.</li>
+              <li class="flex items-center gap-4 px-5 py-3.5"><span class="w-7 shrink-0 font-black text-slate">04</span>Upload the payment screenshot below.</li>
+              <li class="flex items-center gap-4 px-5 py-3.5"><span class="w-7 shrink-0 font-black text-slate">05</span>Submit your booking request.</li>
+            </ol>
+
+            <div class="mt-8 grid gap-5 sm:grid-cols-2">
+              <div class="sm:col-span-2" role="radiogroup" aria-labelledby="method-label">
+                <p id="method-label" class="mb-2 text-sm font-medium text-snow/80">Payment method</p>
+                <div class="grid gap-3 sm:grid-cols-2">
+                  <label class="flex cursor-pointer items-center gap-3 rounded-2xl border border-slate/40 bg-night/60 p-4 transition hover:border-snow/60 has-[:checked]:border-wine has-[:checked]:bg-wine/20 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-snow">
+                    <input type="radio" name="paymentMethod" value="EasyPaisa" class="size-5 shrink-0 appearance-none rounded-full border-2 border-slate/70 bg-night transition-all checked:border-[6px] checked:border-snow focus-visible:outline-none" />
+                    <span class="font-semibold">EasyPaisa</span>
+                  </label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-2xl border border-slate/40 bg-night/60 p-4 transition hover:border-snow/60 has-[:checked]:border-wine has-[:checked]:bg-wine/20 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-snow">
+                    <input type="radio" name="paymentMethod" value="Bank Alfalah" class="size-5 shrink-0 appearance-none rounded-full border-2 border-slate/70 bg-night transition-all checked:border-[6px] checked:border-snow focus-visible:outline-none" />
+                    <span class="font-semibold">Bank Alfalah</span>
+                  </label>
+                </div>
+                <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="paymentMethod"></p>
+              </div>
+
+              <div class="sm:col-span-2">
+                <label for="b-txn" class="mb-1.5 block text-sm font-medium text-snow/80">Transaction ID <span class="text-slate">(optional)</span></label>
+                <input id="b-txn" name="transactionId" type="text" autocomplete="off" placeholder="e.g. the ID shown on your receipt" class="field" />
+              </div>
+
+              <div class="sm:col-span-2">
+                <p class="mb-1.5 text-sm font-medium text-snow/80" id="shot-label">Payment screenshot</p>
+                <label data-dropzone for="b-shot"
+                       class="flex cursor-pointer flex-col items-center justify-center gap-3 rounded-2xl border-2 border-dashed border-slate/50 bg-night/50 p-8 text-center transition hover:border-snow/60 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-snow">
+                  <input id="b-shot" name="attachment" type="file" accept="image/png,image/jpeg,image/webp" class="sr-only" aria-labelledby="shot-label" aria-describedby="shot-hint" />
+                  <span data-drop-empty class="flex flex-col items-center gap-3">
+                    <span aria-hidden="true" class="grid size-14 place-items-center rounded-full border border-slate/50 text-2xl text-slate">↑</span>
+                    <span class="font-semibold">Click to choose a screenshot, or drag it here</span>
+                    <span id="shot-hint" class="text-sm text-slate">PNG, JPG or WebP, up to 5 MB</span>
+                  </span>
+                  <span data-drop-preview hidden class="flex w-full flex-col items-center gap-3 sm:flex-row sm:text-left">
+                    <img alt="Preview of your payment screenshot" class="max-h-48 rounded-xl border border-slate/40 object-contain" />
+                    <span class="flex-1">
+                      <span class="block font-semibold break-all" data-file-name></span>
+                      <span class="block text-sm text-slate" data-file-size></span>
+                      <button type="button" data-file-remove class="mt-3 rounded-full border border-slate/50 px-4 py-1.5 text-sm font-semibold transition hover:border-snow">Remove</button>
+                    </span>
+                  </span>
+                </label>
+                <p class="error mt-1.5 hidden text-sm text-[#ff6b8f]" data-for="screenshot"></p>
+              </div>
+            </div>
+
+            <p class="mt-6 rounded-2xl border border-slate/40 bg-night/50 p-4 text-sm leading-relaxed text-snow/75">
+              <strong class="text-snow">Please note:</strong> uploading a screenshot does not confirm your booking.
+              Your booking stays <strong class="text-snow">pending</strong> until we verify your payment manually.
+              You’ll receive confirmation once it has been verified.
+            </p>
+          </fieldset>
+
+          <button type="submit" data-magnetic
+                  class="group relative inline-flex w-full items-center justify-center gap-2 overflow-hidden rounded-full bg-wine px-8 py-4 font-semibold tracking-wide text-snow uppercase shadow-lg shadow-wine/30 transition duration-300 hover:shadow-xl hover:shadow-wine/50 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-snow">
+            <span class="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-snow/25 to-transparent transition-transform duration-700 group-hover:translate-x-full"></span>
+            <span class="relative" data-label>Submit booking request</span>
+            <span class="relative transition-transform duration-300 group-hover:translate-x-1">→</span>
+          </button>
+        </form>
+
+        <div data-booking-status role="status" aria-live="polite" tabindex="-1" hidden></div>
+      </div>
+    </section>
+
+    <script>R.cta({ title: 'Have a question first?', text: 'Not sure which session is right for you? Send us a message and we’ll help.', label: 'Contact us' })</script>
+  </main>
+
+  <script>SITE.footer()</script>
+  <script src="motion.js"></script>
+  <script src="booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Favicon & app icons (official 4X Agency logo) -->
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/brand/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#0D0907" />
+  <title>Content & Creative Solutions — 4X Agency</title>
+  <meta name="description" content="Content strategy, creative direction, video scripting, storytelling, short-form video, social media planning, graphic design, ad creatives and content marketing from 4X Agency." />
+  <script src="site.js"></script>
+  <script src="content.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="motion.css" />
+</head>
+<body class="min-h-screen overflow-x-hidden bg-night font-display text-snow antialiased">
+  <script>R.background()</script>
+  <script>SITE.header()</script>
+
+  <main class="relative z-10">
+    <script>R.intro({
+      eyebrow: 'Content & Creative',
+      title: 'Content with a purpose',
+      intro: 'We combine strategy, storytelling and design to create content that captures attention and builds trust, and content marketing that turns that attention into long-term growth.',
+      actions: R.btn(R.contactFor('Content Creation'), 'Start a project') + R.ghost(R.u('services.html#content-marketing'), 'Content marketing service')
+    })</script>
+
+    <section class="py-16">
+      <script>R.head({ eyebrow: 'What we create', title: 'Everything your content needs' })</script>
+      <script>R.features([
+        { title: 'Content strategy', text: 'A clear plan for what to create, who it’s for and what it should achieve.' },
+        { title: 'Creative direction', text: 'A consistent look, tone and style across every piece of content.' },
+        { title: 'Video scripting', text: 'Scripts that hook viewers in the first seconds and keep them watching.' },
+        { title: 'Storytelling', text: 'Messages built around stories your audience remembers and repeats.' },
+        { title: 'Short-form video strategy', text: 'Reels and short videos planned to grow reach and engagement.' },
+        { title: 'Social media content planning', text: 'Organized content calendars that keep your channels active and on-brand.' },
+        { title: 'Graphic design', text: 'Social posts, carousels and visuals designed to communicate at a glance.' },
+        { title: 'Ad creatives', text: 'Creative built for paid campaigns on Meta and Google.' },
+        { title: 'Content marketing strategy', text: 'Content that attracts, builds trust and supports sales over time.' },
+        { title: 'Organic audience growth', text: 'Growing a genuine audience through consistent, valuable content.' }
+      ], { cols: 'sm:grid-cols-2 lg:grid-cols-5' })</script>
+    </section>
+
+    <section class="py-16">
+      <script>R.head({ eyebrow: 'Our approach', title: 'From idea to impact' })</script>
+      <script>R.steps([
+        { title: 'Strategy first', text: 'We start with your goals, your audience and what your content needs to achieve.' },
+        { title: 'Ideas & scripts', text: 'We develop ideas, hooks and scripts built around storytelling.' },
+        { title: 'Create & design', text: 'We produce visuals, videos and creatives with a consistent direction.' },
+        { title: 'Distribute & learn', text: 'We publish, track what performs and feed those insights into the next round.' }
+      ])</script>
+    </section>
+
+    <section class="py-16">
+      <script>R.head({ eyebrow: 'Work samples', title: 'Selected content & creative', intro: 'Images and videos from our content and creative work will be shown here.' })</script>
+      <script>R.mediaSlots([
+        { type: 'video', label: 'Short-form video', tall: true },
+        { type: 'image', label: 'Social media design' },
+        { type: 'image', label: 'Ad creative' },
+        { type: 'video', label: 'Reel', tall: true },
+        { type: 'image', label: 'Carousel post' },
+        { type: 'image', label: 'Brand visual' }
+      ])</script>
+    </section>
+
+    <script>R.cta({ title: 'Let’s create something worth watching', text: 'Tell us about your brand and audience, and we’ll plan content that works.', href: R.contactFor('Content Creation'), label: 'Start a project' })</script>
+  </main>
+
+  <script>SITE.footer()</script>
+  <script src="motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+# 4X Agency — Completion Checklist
+
+Last full review: 11 Dec 2026. Every check below was run in the browser on a local preview.
+
+Key: ✅ complete · 🟡 built, waiting on your content (clearly labelled "to be added / to be announced") · ⬜ not started
+
+---
+
+## Pages (19)
+
+| Page | File | Status | Still needs from you |
+|---|---|---|---|
+| Home | `index.html` | ✅ hero (unchanged), intro, services overview, why us, process, courses, team, CTA, contact form · 🟡 featured projects, testimonials, team photos | Projects, testimonials, team photos |
+| About Us | `about.html` | ✅ founder story & vision, Hafsa's photo, team · 🟡 team photos & bios | 4 team photos + short bios |
+| Our Services | `services.html` | ✅ all 8 services: description, what's included, tools, aims, Get started button | — |
+| Courses & Learning | `courses.html` | ✅ 5 course cards, how courses work, FAQ, course inquiry form | Student testimonials (section stays hidden until added) |
+| Digital Marketing | `courses/digital-marketing.html` | ✅ intro, topics, 5-module curriculum, outcomes, audience, skills, FAQ, enroll button · 🟡 course details | Duration, format, schedule, fee, certificate, instructor |
+| E-commerce & Online Business | `courses/ecommerce.html` | ✅ same structure, 5 modules · 🟡 course details | Same as above |
+| Personal Branding (course) | `courses/personal-branding.html` | ✅ same structure, 5 modules · 🟡 course details | Same as above |
+| Content Creation & Storytelling | `courses/content-storytelling.html` | ✅ same structure, 4 modules · 🟡 course details | Same as above |
+| Freelancing & Digital Skills | `courses/freelancing.html` | ✅ same structure, 4 modules · 🟡 course details | Same as above |
+| Personal Branding (service) | `personal-branding.html` | ✅ who it's for, 9 ways we help, 5-step process, CTA | — |
+| Content & Creative | `content-creative.html` | ✅ 10 capabilities, approach · 🟡 6 work-sample slots | Images and videos |
+| Portfolio | `portfolio.html` | ✅ category filter (7 categories), interactive cards · 🟡 project slots | Approved client projects |
+| Our Process | `process.html` | ✅ 5-step animated timeline | — |
+| Tools & Technologies | `tools.html` | ✅ 12 tools in 4 groups (9 logos, initials for Canva, Photoshop, CapCut) | Optional: logo files for those 3 |
+| Why Choose Us | `why-us.html` | ✅ all 8 reasons | — |
+| Results & Achievements | `results.html` | ✅ "At a glance" facts, highlights · 🟡 5 number slots | Real numbers |
+| Testimonials | `testimonials.html` | 🟡 6 labelled slots | Real client testimonials |
+| Consultation | `consultation.html` | ✅ 2 packages (30 min PKR 2,000 · 60 min PKR 3,000), booking form, EasyPaisa & Bank Alfalah cards with copy buttons, screenshot upload, pending-verification flow · 🟡 bookings backend | Connect the Google Sheet backend (see `4x-agency-booking-backend/SETUP.md`) |
+| Contact Us | `contact.html` | ✅ form (name, email, phone, service, message) · 🟡 contact details | Email, phone, socials, form service |
+| Footer (every page) | `site.js` | ✅ logo, description, tagline, links, services, courses, copyright · 🟡 contact & socials | Email, phone, Instagram, LinkedIn, Facebook |
+
+## Features
+
+- ✅ Menu bar on every page + full-screen menu with all 13 pages (opens, closes with Esc, locks scrolling)
+- ✅ No "Coming soon" labels anywhere; all 47 internal links checked and working
+- ✅ Every page has its own search title and description
+- ✅ "Get started" / "Enquire" buttons open the Contact form with the right service already selected
+- ✅ Forms: validation, any valid email address (Gmail-only rule removed 13 Dec 2026), loading ("Sending…") and error states, and an honest "not sent" message until a form service is connected
+- ✅ Motion on every page: word-by-word headings, scroll reveals, cards that rise into place, scroll-lit text, cursor glow, magnetic buttons, tilt, timeline that fills as you scroll, animated accordions, page transitions, hiding menu bar, scroll progress bar
+- ✅ Respects "reduce motion" settings
+- ✅ Mobile (375 px): no page is wider than the screen on any of the 18 pages
+- ✅ Existing features kept: hero, dot wave, founder photo, all earlier animations
+
+## Still needed from you (asked one at a time)
+
+1. ⏳ Official contact email
+2. ⏳ Phone number
+3. ⏳ Instagram, LinkedIn, Facebook URLs
+4. ✅ Form service: FormSubmit connected and activated (13 Dec 2026) for all 4 forms; a test booking arrived with the screenshot attached. Optional: replace the address in `site.js` with FormSubmit's random string to hide it from spam bots.
+4b. ✅ Bookings go through FormSubmit too, with the payment screenshot attached (Google Sheet backend in `4x-agency-booking-backend/` is now optional, not used).
+5. ⏳ Team photos and short bios
+6. ⏳ Course details: duration, format, schedule, fee, certificate, instructor (per course)
+7. ⏳ Approved client projects (title, category, industry, description, screenshots, services, results)
+8. ⏳ Content & creative samples (images/videos)
+9. ⏳ Real numbers for Results
+10. ⏳ Real client testimonials (and student testimonials, if any)
+11. ✅ Official logo: browser-tab favicon (transparent ICO + PNG) and Apple/Android home-screen icons (white background). Header and footer keep the text logo, because the black "4" disappears on the dark site (13 Dec 2026). Original kept at `images/4x-logo-original.webp`.
+
+## Where to edit
+
+- **Consultation prices & payment details:** `content.js` (`PACKAGES`, `PAYMENT_METHODS`) and `PACKAGES` in `4x-agency-booking-backend/Code.gs` top of `site.js` (`SITE_CONFIG`)
+- **All services, courses, process, tools, team, projects, testimonials, numbers:** `content.js`
+- **Images:** put them in `images/` and reference them in `content.js`
+
+## Before going live
+
+- ⬜ Replace the Tailwind CDN script with a compiled CSS file (faster loading)
+- ⬜ Compress images
+- ⬜ Connect the form service

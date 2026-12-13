@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Favicon & app icons (official 4X Agency logo) -->
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/brand/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#0D0907" />
+  <title>About Us — 4X Agency</title>
+  <meta name="description" content="Meet 4X Agency: founded by Hafsa Ashraf and powered by a team of content, development, design and creative strategy professionals." />
+
+  <script src="site.js"></script>
+  <script src="content.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="motion.css" />
+</head>
+<body class="min-h-screen overflow-x-hidden bg-night font-display text-snow antialiased">
+
+  <!-- Animated background blobs -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0">
+    <div data-depth="40" class="absolute inset-0"><div class="absolute -top-32 -left-32 size-[32rem] rounded-full bg-wine/60 blur-3xl animate-float motion-reduce:animate-none"></div></div>
+    <div data-depth="-30" class="absolute inset-0"><div class="absolute -right-40 -bottom-40 size-[36rem] rounded-full bg-slate/40 blur-3xl animate-float-2 motion-reduce:animate-none"></div></div>
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#58707A14_1px,transparent_1px),linear-gradient(to_bottom,#58707A14_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]"></div>
+  </div>
+
+  <script>SITE.header()</script>
+
+  <main class="relative z-10 mx-auto max-w-4xl px-6 pt-36 pb-24">
+
+    <!-- ============ INTRO ============ -->
+    <section class="text-center">
+      <script>SITE.writeBadge('About Us', 0, 'animate-fade motion-reduce:animate-none')</script>
+      <h1 data-split data-split-delay="0.15" class="mt-8 text-5xl font-black tracking-tight sm:text-7xl">
+        <span class="m-mask"><span class="m-word">Who</span></span>
+        <span class="m-mask"><span class="m-word">we</span></span>
+        <span class="m-mask"><span class="m-word"><span class="inline-block pb-[0.2em] -mb-[0.2em] bg-[linear-gradient(110deg,#FFFFFF_35%,#58707A_50%,#FFFFFF_65%)] bg-[length:200%_auto] bg-clip-text text-transparent [animation:shimmer_6s_linear_1.2s_infinite] motion-reduce:animate-none">are</span></span></span>
+      </h1>
+      <div data-draw style="--draw-delay: 0.6s" class="mx-auto mt-6 h-1 w-24 rounded-full bg-gradient-to-r from-wine to-slate"></div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section data-stack data-spotlight class="mt-16 grid items-center gap-10 rounded-3xl border border-slate/30 bg-ink/70 p-8 text-lg leading-relaxed text-snow/80 backdrop-blur-xl sm:p-12 md:grid-cols-[16rem_1fr]">
+      <!-- Founder photo -->
+      <figure class="group mx-auto w-full max-w-64">
+        <div data-tilt="10" class="relative">
+          <!-- glow behind the photo -->
+          <div aria-hidden="true" class="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-wine to-slate opacity-50 blur-xl transition duration-500 group-hover:opacity-80"></div>
+          <div data-img-reveal class="relative rounded-3xl ring-2 ring-snow/15 transition duration-500 group-hover:-translate-y-1 group-hover:ring-wine/70">
+            <img src="images/hafsa-ashraf.png"
+                 alt="Hafsa Ashraf, founder of 4X Agency"
+                 width="485" height="543"
+                 class="block aspect-[4/5] w-full rounded-3xl object-cover object-top" />
+          </div>
+        </div>
+        <figcaption class="mt-5 text-center">
+          <span class="block font-bold text-snow">Hafsa Ashraf</span>
+          <span class="text-sm text-slate">Founder</span>
+        </figcaption>
+      </figure>
+
+      <div data-scrub>
+      <p>
+        4X Agency was founded by <strong class="font-semibold text-snow">Hafsa Ashraf</strong>
+        (<a href="https://hafsaashraf.co" target="_blank" rel="noopener noreferrer" class="font-semibold text-snow underline decoration-wine decoration-2 underline-offset-4 transition hover:decoration-slate">HafsaAshraf.co</a>),
+        an entrepreneur, digital marketer, and performance marketing strategist with hands-on experience in
+        e-commerce, digital marketing, paid advertising, brand positioning, content strategy, and business growth.
+      </p>
+      <p class="mt-6">
+        Her vision is to build an agency that combines strategic thinking, creative execution, technology, and
+        practical knowledge to help businesses and individuals grow in the digital world.
+      </p>
+      </div>
+    </section>
+
+    <!-- ============ TEAM ============ -->
+    <section class="mt-24">
+      <h2 data-split class="text-center text-3xl font-black tracking-tight sm:text-4xl">Meet Our Team</h2>
+      <p data-scrub class="mx-auto mt-6 max-w-2xl text-center text-lg leading-relaxed text-snow/80">
+        4X Agency is powered by a dedicated team of professionals, each bringing different skills and perspectives.
+      </p>
+
+      <!-- Team cards (with photo and bio slots) come from content.js -> TEAM -->
+      <div class="-mx-6"><script>R.team()</script></div>
+    </section>
+
+    <!-- ============ CLOSING ============ -->
+    <section data-stagger class="mt-24 text-center">
+      <div class="mb-8"><script>SITE.writeBadge('Our belief', 1)</script></div>
+      <p data-scrub class="mx-auto max-w-2xl text-xl leading-relaxed text-snow/80">
+        At 4X Agency, we believe growth starts with thinking differently, executing smarter, and aiming higher.
+      </p>
+      <p class="mt-8 text-3xl font-black tracking-tight sm:text-5xl">
+        Don’t Think <span class="text-slate line-through decoration-wine decoration-4">2X</span>.
+        Think <span class="underline decoration-wine decoration-4 underline-offset-8">4X</span>.
+      </p>
+
+      <a href="index.html#contact" data-magnetic
+         class="group relative mt-12 inline-flex items-center gap-2 overflow-hidden rounded-full bg-wine px-8 py-3 font-semibold text-snow shadow-lg shadow-wine/30 transition duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-wine/50 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-snow">
+        <span class="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-snow/25 to-transparent transition-transform duration-700 group-hover:translate-x-full"></span>
+        <span class="relative">Work with us</span>
+        <span class="relative transition-transform duration-300 group-hover:translate-x-1">→</span>
+      </a>
+    </section>
+  </main>
+
+  <script>SITE.footer()</script>
+  <script src="motion.js"></script>
+</body>
+</html>

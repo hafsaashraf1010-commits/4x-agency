@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Favicon & app icons (official 4X Agency logo) -->
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/brand/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#0D0907" />
+  <title>Courses & Learning — 4X Agency</title>
+  <meta name="description" content="Practical courses from 4X Agency: Digital Marketing, E-commerce & Online Business, Personal Branding, Content Creation & Storytelling, and Freelancing & Digital Skills." />
+  <script src="site.js"></script>
+  <script src="content.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="motion.css" />
+</head>
+<body class="min-h-screen overflow-x-hidden bg-night font-display text-snow antialiased">
+  <script>R.background()</script>
+  <script>SITE.header()</script>
+
+  <main class="relative z-10">
+    <script>R.intro({
+      eyebrow: 'Courses & Learning',
+      title: 'Learn practical digital skills',
+      intro: 'Alongside our agency work, 4X Agency offers learning programs that help you develop practical digital skills, build a personal brand and understand how the digital business world really works.',
+      actions: R.btn('#programs', 'Explore courses', '↓') + R.ghost('#enquire', 'Ask about a course')
+    })</script>
+
+    <section id="programs" class="scroll-mt-24 py-16">
+      <script>R.head({ eyebrow: 'Programs', title: 'Five learning programs', intro: 'Each course has its own page with the full curriculum, learning outcomes, the skills you’ll build and answers to common questions.' })</script>
+      <script>R.courseCards()</script>
+    </section>
+
+    <section class="py-16">
+      <script>R.head({ eyebrow: 'How the courses work', title: 'Built around real-world skills' })</script>
+      <script>R.features([
+        { title: 'Real-world focus', text: 'Every course is built around how things actually work in real businesses, not just theory.' },
+        { title: 'Module-by-module curriculum', text: 'Topics are grouped into clear modules, so you always know what you’re learning and why.' },
+        { title: 'Clear learning outcomes', text: 'Each course lists exactly what you’ll be able to do by the end.' },
+        { title: 'Skills you can use', text: 'Apply what you learn to your own business, your clients or your career.' }
+      ], { cols: 'sm:grid-cols-2 lg:grid-cols-4' })</script>
+    </section>
+
+    <script>
+      // Student testimonials appear only once real ones are added in content.js
+      if (SITE.CONTENT.STUDENT_TESTIMONIALS.length) R.head({ eyebrow: 'Students', title: 'What students say' });
+      else document.currentScript.remove();
+    </script>
+    <script>
+      if (SITE.CONTENT.STUDENT_TESTIMONIALS.length) R.testimonials({ kind: 'student' });
+      else document.currentScript.remove();
+    </script>
+
+    <section class="mx-auto max-w-4xl px-6 py-16">
+      <script>R.head({ eyebrow: 'FAQ', title: 'Common questions' })</script>
+      <div class="mt-12">
+        <script>R.faq([
+          { q: 'What are the course fees, durations and schedules?', a: 'These details haven’t been announced yet. Send us an inquiry and we’ll share them as soon as they’re confirmed.' },
+          { q: 'Are the courses online or in person?', a: 'The format for each course will be confirmed when the course details are announced.' },
+          { q: 'Will I receive a certificate?', a: 'This will be confirmed when the full course details are announced.' },
+          { q: 'Which course should I choose?', a: 'Each course page lists who it’s designed for and what you’ll be able to do by the end. If you’re still unsure, send us an inquiry with your goals and we’ll help you choose.' },
+          { q: 'How do I enroll?', a: 'Use the inquiry form below or the “Enquire to enroll” button on any course page, and we’ll get in touch with the next steps.' }
+        ])</script>
+      </div>
+    </section>
+
+    <script>R.courseInquiry()</script>
+  </main>
+
+  <script>SITE.footer()</script>
+  <script src="motion.js"></script>
+  <script>SITE.initForm(document.getElementById('course-form'))</script>
+</body>
+</html>

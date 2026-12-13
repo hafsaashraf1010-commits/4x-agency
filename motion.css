@@ -1,0 +1,111 @@
+/* =====================================================================
+   4X Agency — motion layer
+   Only movement lives here: no colours, fonts or layout are changed.
+   Hidden "before" states apply only when <html> has .js-motion, which is
+   set in <head> unless the visitor prefers reduced motion.
+   ===================================================================== */
+
+:root {
+  --ease-out: cubic-bezier(0.19, 1, 0.22, 1);   /* fast start, long soft landing */
+  --ease-io:  cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* ---------- Page transitions between Home and About (Chrome/Edge) ---------- */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: vt-out 0.45s var(--ease-io) both; }
+::view-transition-new(root) { animation: vt-in 0.8s var(--ease-out) 0.1s both; }
+@keyframes vt-out { to   { opacity: 0; transform: translateY(-24px) scale(0.985); filter: blur(6px); } }
+@keyframes vt-in  { from { opacity: 0; transform: translateY(32px); filter: blur(6px); } }
+[data-nav] { view-transition-name: site-nav; } /* menu bar stays put while pages swap */
+
+/* ---------- Scroll progress bar ---------- */
+.scroll-progress {
+  position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 30;
+  background: linear-gradient(90deg, #630326, #58707A);
+  transform: scaleX(0); transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+/* ---------- Menu bar: hides on scroll down, returns on scroll up ---------- */
+[data-nav] { transition: transform 0.6s var(--ease-out), background-color 0.4s ease, box-shadow 0.4s ease; }
+[data-nav].is-hidden { transform: translateY(-100%); }
+[data-nav].is-scrolled { background-color: rgb(13 9 7 / 0.85); box-shadow: 0 10px 30px -10px rgb(0 0 0 / 0.6); }
+
+/* Menu links: underline sweeps in from the left on hover */
+[data-nav] a[data-link] { position: relative; }
+[data-nav] a[data-link]:not([aria-current])::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -9px; height: 2px; border-radius: 2px;
+  background: #630326; transform: scaleX(0); transform-origin: 100% 50%;
+  transition: transform 0.45s var(--ease-out);
+}
+[data-nav] a[data-link]:not([aria-current]):hover::after { transform: scaleX(1); transform-origin: 0 50%; }
+
+/* ---------- Masked word reveal (words slide up from behind a hidden edge) ---------- */
+/* Padding + equal negative margin give letters like g and y room, so nothing is cut off. */
+.m-mask {
+  display: inline-block; overflow: hidden; vertical-align: top;
+  padding: 0 0.06em 0.24em; margin: 0 -0.06em -0.24em;
+}
+.m-word { display: inline-block; }
+.js-motion .m-word { transform: translateY(118%) rotate(5deg); transform-origin: 0 100%; }
+.js-motion [data-split].is-in .m-word { animation: m-up 1.2s var(--ease-out) var(--d, 0s) forwards; }
+@keyframes m-up { to { transform: none; } }
+
+/* ---------- Staggered entrance for groups (cards, form fields) ---------- */
+.js-motion [data-stagger] > :not([data-done]) {
+  opacity: 0; transform: translateY(28px); filter: blur(6px);
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out), filter 0.9s var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 90ms);
+}
+.js-motion [data-stagger].is-in > :not([data-done]) { opacity: 1; transform: none; filter: none; }
+
+/* ---------- Lines that draw themselves ---------- */
+.js-motion [data-draw] { transform: scaleX(0); transition: transform 1.3s var(--ease-out) var(--draw-delay, 0.2s); }
+.js-motion [data-draw].is-in { transform: scaleX(1); }
+
+/* ---------- Image reveal: wipes up from the bottom, then drifts with scroll ---------- */
+[data-img-reveal] { overflow: hidden; }
+[data-img-reveal] img { scale: 1.12; translate: 0 var(--py, 0px); will-change: translate; }
+.js-motion [data-img-reveal] { clip-path: inset(100% 0 0 0 round 1.5rem); transition: clip-path 1.4s var(--ease-out) 0.15s; }
+.js-motion [data-img-reveal] img { scale: 1.35; transition: scale 1.8s var(--ease-out) 0.15s; }
+/* Negative inset keeps the photo's ring (drawn just outside the edge) visible. */
+.js-motion [data-img-reveal].is-in { clip-path: inset(-6px -6px -6px -6px round 1.85rem); }
+.js-motion [data-img-reveal].is-in img { scale: 1.12; }
+
+/* ---------- Cursor spotlight on cards ---------- */
+[data-spotlight] { position: relative; isolation: isolate; }
+[data-spotlight]::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgb(99 3 38 / 0.38), transparent 70%);
+  opacity: 0; transition: opacity 0.4s ease;
+}
+[data-spotlight]:hover::after { opacity: 1; }
+
+/* ---------- Word-by-word light-up while scrolling ---------- */
+[data-scrub] .sw { transition: opacity 0.2s linear; }
+
+/* ---------- Scroll-linked elements get GPU hints ---------- */
+[data-stack], [data-hero-out], [data-depth], [data-tilt] { will-change: transform; }
+[data-tilt] { transform-style: preserve-3d; }
+
+/* ---------- Hero dot wave ---------- */
+[data-wave] {
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 35%, #000 80%, transparent);
+          mask-image: linear-gradient(to bottom, transparent, #000 35%, #000 80%, transparent);
+}
+
+/* ---------- Timeline line that fills while scrolling ---------- */
+.js-motion [data-fill] { transform: scaleY(0); transform-origin: top; transition: transform 0.15s linear; }
+
+/* ---------- Accordions (curriculum, FAQ) ---------- */
+details[data-acc] > summary { list-style: none; cursor: pointer; }
+details[data-acc] > summary::-webkit-details-marker { display: none; }
+details[data-acc] [data-acc-icon] { transition: transform 0.45s var(--ease-out), color 0.3s ease; }
+details[data-acc][open] [data-acc-icon] { transform: rotate(45deg); color: #fff; }
+.js-motion details[data-acc][open] > :not(summary) { animation: acc-in 0.55s var(--ease-out); }
+@keyframes acc-in { from { opacity: 0; transform: translateY(-8px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+  [data-wave] { display: none; }
+}
