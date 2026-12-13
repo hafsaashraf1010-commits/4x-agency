@@ -333,7 +333,7 @@
     const words = title.split(' ');
     return words.map((w, i) => {
       const inner = shimmerLast && i === words.length - 1
-        ? `<span class="inline-block pb-[0.2em] -mb-[0.2em] bg-[linear-gradient(110deg,#FFFFFF_35%,#58707A_50%,#FFFFFF_65%)] bg-[length:200%_auto] bg-clip-text text-transparent [animation:shimmer_6s_linear_1.2s_infinite] motion-reduce:animate-none">${w}</span>`
+        ? `<span class="inline-block pb-[0.2em] -mb-[0.2em] bg-[linear-gradient(110deg,var(--color-snow)_35%,var(--color-slate)_50%,var(--color-snow)_65%)] bg-[length:200%_auto] bg-clip-text text-transparent [animation:shimmer_6s_linear_1.2s_infinite] motion-reduce:animate-none">${w}</span>`
         : w;
       return `<span class="m-mask"><span class="m-word">${inner}</span></span>`;
     }).join(' ');

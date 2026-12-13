@@ -279,11 +279,12 @@
       cur.s = lerp(cur.s, inside && finePointer ? 1 : 0, 0.06);
 
       ctx.clearRect(0, 0, w, h);
+      const light = root.dataset.theme === 'light';
 
       // Wine glow that follows the cursor
       if (cur.s > 0.01) {
         const g = ctx.createRadialGradient(cur.x, cur.y, 0, cur.x, cur.y, 220);
-        g.addColorStop(0, `rgba(99, 3, 38, ${0.45 * cur.s})`);
+        g.addColorStop(0, `rgba(99, 3, 38, ${(light ? 0.16 : 0.45) * cur.s})`);
         g.addColorStop(1, 'rgba(99, 3, 38, 0)');
         ctx.fillStyle = g;
         ctx.fillRect(0, 0, w, h);
@@ -303,8 +304,8 @@
           sy -= bump * 26;
           const size = (1.5 / z) * (1 + bump * 1.4);
           const a = clamp(1.15 / z, 0.1, 0.85) * 0.6 + bump * 0.4;
-          // slate (#58707A) warming toward white under the cursor
-          const cr = Math.round(88 + 167 * bump), cg = Math.round(112 + 143 * bump), cb = Math.round(122 + 133 * bump);
+          // slate (#58707A) warming toward white under the cursor (toward wine #630326 in light mode)
+          const cr = Math.round(88 + (light ? 11 : 167) * bump), cg = Math.round(112 + (light ? -109 : 143) * bump), cb = Math.round(122 + (light ? -84 : 133) * bump);
           ctx.fillStyle = `rgba(${cr}, ${cg}, ${cb}, ${a})`;
           ctx.beginPath();
           ctx.arc(sx, sy, size, 0, Math.PI * 2);

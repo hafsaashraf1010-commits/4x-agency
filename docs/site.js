@@ -37,6 +37,16 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
   const PRERENDER = /[?&]prerender\b/.test(location.search);
   const STATIC = document.documentElement.hasAttribute('data-static');
 
+  /* ---------- Theme: dark (default) or light, remembered on this device ---------- */
+  const THEME_KEY = '4x-theme';
+  const THEME_COLOR = { dark: '#0D0907', light: '#F6F4F1' };
+  const storedTheme = () => { try { return localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark'; } catch { return 'dark'; } };
+  const setTheme = (theme) => {
+    document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', THEME_COLOR[theme]);
+  };
+  if (!PRERENDER) setTheme(storedTheme()); // runs in <head>, so the page never flashes the wrong theme
+
   /* ---------- Pages. ready:false = not built yet: shown as "Soon", not linked ---------- */
   const PAGES = {
     home:            { href: 'index.html',             label: 'Home',                  ready: true },
@@ -122,6 +132,50 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
     @utility ph {
       @apply inline-flex items-center gap-1.5 rounded-md border border-dashed border-slate/60 px-2 py-0.5 text-sm text-slate;
     }
+
+    /* =================================================================
+       LIGHT MODE ✏️ (the dark theme above stays the default)
+       Every page is built from the five brand colours, so light mode
+       swaps their values: night → page, ink → cards, snow → text.
+       ================================================================= */
+    html[data-theme="light"] {
+      --color-night: #F6F4F1;  /* page background: warm off-white */
+      --color-ink:   #FFFFFF;  /* cards and surfaces */
+      --color-snow:  #1A1D24;  /* text: the brand ink */
+      --color-slate: #58707A;
+      --color-wine:  #630326;
+      color-scheme: light;
+    }
+    /* Text stays white on solid wine and wine gradients (buttons, numbers, selected filters) */
+    html[data-theme="light"] :is(.bg-wine, [class~="from-wine"], [class~="from-wine/70"], [aria-pressed="true"][class~="aria-pressed:bg-wine"]) {
+      --color-snow: #FFFFFF; color: #FFFFFF;
+    }
+    /* Secondary text: ink fades faster on off-white than white does on black, so these sit a step darker */
+    html[data-theme="light"] [class~="text-snow/50"]:not(:hover):not([aria-pressed="true"]) { color: color-mix(in oklab, var(--color-snow) 66%, transparent); }
+    html[data-theme="light"] [class~="text-snow/60"]:not(:hover):not([aria-pressed="true"]) { color: color-mix(in oklab, var(--color-snow) 72%, transparent); }
+    html[data-theme="light"] [class~="text-snow/70"]:not(:hover):not([aria-pressed="true"]) { color: color-mix(in oklab, var(--color-snow) 78%, transparent); }
+    /* Cards: soft, layered shadow instead of a glow */
+    html[data-theme="light"] :is([class~="bg-ink/70"], [class~="bg-ink/60"]) {
+      box-shadow: 0 1px 2px rgb(26 29 36 / 0.04), 0 18px 40px -20px rgb(26 29 36 / 0.16);
+    }
+    /* Background colour washes: gentle tints on a light page */
+    html[data-theme="light"] .blur-3xl[class~="bg-wine/60"] { opacity: 0.2; }
+    html[data-theme="light"] .blur-3xl[class~="bg-slate/40"] { opacity: 0.28; }
+    /* Menu bar after scrolling */
+    html[data-theme="light"] [data-nav].is-scrolled { background-color: rgb(246 244 241 / 0.88); box-shadow: 0 10px 30px -14px rgb(26 29 36 / 0.2); }
+    /* Cursor glow on cards, open accordion icon */
+    html[data-theme="light"] [data-spotlight]::after { background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgb(99 3 38 / 0.09), transparent 70%); }
+    html[data-theme="light"] details[data-acc][open] [data-acc-icon] { color: #630326; }
+    /* Form errors in wine (the dark theme's pink is too faint on white) */
+    html[data-theme="light"] [class~="text-[#ff6b8f]"] { color: #630326; }
+    html[data-theme="light"] [class~="border-[#ff6b8f]"] { border-color: #630326; }
+    html[data-theme="light"] [class~="border-[#ff6b8f]/60"] { border-color: rgb(99 3 38 / 0.45); }
+    html[data-theme="light"] [class~="bg-[#ff6b8f]/10"] { background-color: rgb(99 3 38 / 0.06); }
+
+    /* Theme button: sun in dark mode (switch to light), moon in light mode */
+    [data-theme-toggle] svg { position: absolute; transition: transform 0.6s cubic-bezier(0.19, 1, 0.22, 1), opacity 0.35s ease; }
+    html:not([data-theme="light"]) [data-theme-toggle] [data-icon="moon"],
+    html[data-theme="light"] [data-theme-toggle] [data-icon="sun"] { opacity: 0; transform: rotate(-90deg) scale(0.4); }
   `;
   if (!STATIC && !PRERENDER) document.head.append(theme); // built pages use the compiled assets/site.css
   // Build pass only: seo.js adds the schema, canonical and social-preview tags, which are saved into the built page.
@@ -263,6 +317,12 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
               <span class="relative">Let’s talk</span>
               <span class="relative transition-transform duration-300 group-hover:translate-x-0.5">→</span>
             </a>
+            <!-- Dark / light mode -->
+            <button type="button" data-theme-toggle aria-label="Switch to light mode" title="Switch to light mode"
+                    class="relative grid size-10 place-items-center overflow-hidden rounded-full border border-slate/40 bg-ink/60 text-snow/80 transition hover:border-snow/60 hover:text-snow focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-snow">
+              <svg data-icon="sun" aria-hidden="true" viewBox="0 0 24 24" class="size-[18px]" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+              <svg data-icon="moon" aria-hidden="true" viewBox="0 0 24 24" class="size-[18px]" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </button>
             <button type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu"
                     class="group grid size-10 place-items-center rounded-full border border-slate/40 bg-ink/60 transition hover:border-snow/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-snow">
               <span class="sr-only" data-menu-label>Open menu</span>
@@ -286,10 +346,42 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
       </div>`;
 
     script.ownerDocument.currentScript.replaceWith(fromHtml(html));
-    if (!PRERENDER) initMenu();
+    if (!PRERENDER) { initMenu(); initTheme(); }
   };
   // Built pages: the menu is already in the HTML, so only its behaviour is attached.
-  if (STATIC) document.addEventListener('DOMContentLoaded', () => { if (document.querySelector('[data-menu-toggle]')) initMenu(); });
+  if (STATIC) document.addEventListener('DOMContentLoaded', () => { if (document.querySelector('[data-menu-toggle]')) { initMenu(); initTheme(); } });
+
+  /* Theme button: the new theme spreads out in a circle from the button (plain cross-fade where unsupported). */
+  function initTheme() {
+    const btn = document.querySelector('[data-theme-toggle]');
+    if (!btn) return;
+    const root = document.documentElement;
+    const next = () => (root.dataset.theme === 'light' ? 'dark' : 'light');
+    const label = () => { const t = `Switch to ${next()} mode`; btn.setAttribute('aria-label', t); btn.title = t; };
+    const apply = (theme) => { setTheme(theme); label(); };
+    label();
+
+    btn.addEventListener('click', () => {
+      const theme = next();
+      try { localStorage.setItem(THEME_KEY, theme); } catch { /* private browsing: still switches for this page */ }
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return apply(theme);
+      if (document.startViewTransition) {
+        const r = btn.getBoundingClientRect();
+        const x = r.left + r.width / 2, y = r.top + r.height / 2;
+        root.style.setProperty('--tx', `${x}px`);
+        root.style.setProperty('--ty', `${y}px`);
+        root.style.setProperty('--tr', `${Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y))}px`);
+        root.classList.add('theme-vt');
+        document.startViewTransition(() => apply(theme)).finished.finally(() => root.classList.remove('theme-vt'));
+      } else {
+        root.classList.add('theme-fade');
+        apply(theme);
+        setTimeout(() => root.classList.remove('theme-fade'), 600);
+      }
+    });
+    // Another open tab switched the theme
+    addEventListener('storage', (e) => { if (e.key === THEME_KEY) apply(storedTheme()); });
+  }
 
   function initMenu() {
     const btn = document.querySelector('[data-menu-toggle]');
