@@ -56,7 +56,7 @@ Key: ✅ complete · 🟡 built, waiting on your content (clearly labelled "to b
 8. ⏳ Content & creative samples (images/videos)
 9. ⏳ Real numbers for Results
 10. ⏳ Real client testimonials (and student testimonials, if any)
-11. ✅ Official logo: browser-tab favicon (transparent ICO + PNG) and Apple/Android home-screen icons (white background). Header and footer keep the text logo, because the black "4" disappears on the dark site (13 Dec 2026). Original kept at `images/4x-logo-original.webp`.
+11. ✅ Official logo: browser-tab favicon (transparent ICO + PNG) and Apple/Android home-screen icons (white background). Header and footer show the logo mark: the original in light mode (`images/brand/4x-logo-mark.png`), and in dark mode a reversed version with the black parts in white and the wine X unchanged (`images/brand/4x-logo-mark-reversed.png`, approved 13 Dec 2026). Original kept at `images/4x-logo-original.webp`.
 
 ## Where to edit
 
