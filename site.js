@@ -9,7 +9,9 @@
    Leave a value as '' and the site shows a clearly labelled placeholder.
    ===================================================================== */
 window.SITE_CONFIG = {
-  email: '',          // e.g. 'hello@4xagency.com'
+  // The live address. Used for search engines (canonical links, sitemap, schema). Change it when the domain is ready.
+  siteUrl: 'https://hafsaashraf1010-commits.github.io/4x-agency/',
+  email: '',         // e.g. 'hello@4xagency.com'
   phone: '',          // e.g. '+92 300 1234567'
   instagram: '',      // full URL
   linkedin: '',       // full URL
@@ -29,6 +31,10 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
   const script = document.currentScript;
   const ROOT = new URL('.', script.src).href; // site root, so pages in sub-folders link correctly
   const CFG = window.SITE_CONFIG;
+  // build/build.ps1 opens each page with ?prerender and saves the finished HTML into docs/.
+  // Those built pages carry <html data-static>: their content is already there, so only behaviour is attached here.
+  const PRERENDER = /[?&]prerender\b/.test(location.search);
+  const STATIC = document.documentElement.hasAttribute('data-static');
 
   /* ---------- Pages. ready:false = not built yet: shown as "Soon", not linked ---------- */
   const PAGES = {
@@ -116,10 +122,12 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
       @apply inline-flex items-center gap-1.5 rounded-md border border-dashed border-slate/60 px-2 py-0.5 text-sm text-slate;
     }
   `;
-  document.head.append(theme);
+  if (!STATIC && !PRERENDER) document.head.append(theme); // built pages use the compiled assets/site.css
+  // Build pass only: seo.js adds the schema, canonical and social-preview tags, which are saved into the built page.
+  if (PRERENDER) document.write(`<script src="${ROOT}seo.js"><\/script>`);
 
   /* ---------- Motion switch (used by motion.css / motion.js) ---------- */
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (!PRERENDER && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.documentElement.classList.add('js-motion');
     // If motion.js never loads, show everything rather than leaving it hidden.
     setTimeout(() => { if (!window.__motionReady) document.documentElement.classList.remove('js-motion'); }, 2500);
@@ -277,8 +285,10 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
       </div>`;
 
     script.ownerDocument.currentScript.replaceWith(fromHtml(html));
-    initMenu();
+    if (!PRERENDER) initMenu();
   };
+  // Built pages: the menu is already in the HTML, so only its behaviour is attached.
+  if (STATIC) document.addEventListener('DOMContentLoaded', () => { if (document.querySelector('[data-menu-toggle]')) initMenu(); });
 
   function initMenu() {
     const btn = document.querySelector('[data-menu-toggle]');
@@ -403,6 +413,7 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
   };
 
   SITE.initForm = (form) => {
+    if (PRERENDER) return; // attached when the built page loads, so it isn't saved into the HTML twice
     const fields = [...form.querySelectorAll('input, select, textarea')].filter((f) => RULES[f.name]);
     const status = form.querySelector('[data-form-status]') || form.parentElement.querySelector('[data-form-status]');
     const submit = form.querySelector('[type="submit"]');

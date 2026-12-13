@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hafsaashraf1010-commits.github.io/4x-agency/sitemap.xml

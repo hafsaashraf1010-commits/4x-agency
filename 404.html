@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Favicon & app icons (official 4X Agency logo) -->
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/brand/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#0D0907" />
+  <title>Page not found — 4X Agency</title>
+  <meta name="description" content="This page doesn’t exist. Head back to the 4X Agency home page or explore our services and courses." />
+  <script src="site.js"></script>
+  <script src="content.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="motion.css" />
+</head>
+<body class="min-h-screen overflow-x-hidden bg-night font-display text-snow antialiased">
+  <script>R.background()</script>
+  <script>SITE.header()</script>
+
+  <main class="relative z-10">
+    <script>R.intro({
+      eyebrow: 'Error 404',
+      title: 'Page not found',
+      intro: 'The page you’re looking for doesn’t exist or has moved. Try one of these instead.',
+      actions: R.btn(R.u('index.html'), 'Back to home') + R.ghost(R.u('services.html'), 'Our services') + R.ghost(R.u('courses.html'), 'Courses')
+    })</script>
+  </main>
+
+  <script>SITE.footer()</script>
+  <script src="motion.js"></script>
+</body>
+</html>

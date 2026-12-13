@@ -1,0 +1,41 @@
+# 4X Agency
+
+> 4X Agency is a digital growth agency offering performance marketing, social media management, website development, personal branding, content creation, content marketing, creative design and growth consulting, plus practical courses in digital skills. Slogan: “Don’t Think 2X. Think 4X.”
+
+Founded by Hafsa Ashraf (https://hafsaashraf.co).
+
+## Services
+- [Performance Marketing](https://hafsaashraf1010-commits.github.io/4x-agency/services.html#performance-marketing): Strategic advertising campaigns designed to reach the right audience, generate leads, and improve business performance.
+- [Social Media Management](https://hafsaashraf1010-commits.github.io/4x-agency/services.html#social-media-management): Helping businesses establish a consistent online presence through strategic content planning, account management, and audience engagement.
+- [Website Development](https://hafsaashraf1010-commits.github.io/4x-agency/services.html#website-development): Building modern, responsive, and user-friendly websites that support business objectives and improve customer experience.
+- [Personal Branding](https://hafsaashraf1010-commits.github.io/4x-agency/services.html#personal-branding): Helping entrepreneurs, professionals, founders, and individuals build a recognizable personal brand through strategic positioning and consistent digital communication.
+- [Content Creation](https://hafsaashraf1010-commits.github.io/4x-agency/services.html#content-creation): Developing creative and engaging content that communicates brand value and captures audience attention.
+- [Content Marketing](https://hafsaashraf1010-commits.github.io/4x-agency/services.html#content-marketing): Building content strategies that attract the right audience, establish trust, generate engagement, and support long-term business growth.
+- [Creative & Design Solutions](https://hafsaashraf1010-commits.github.io/4x-agency/services.html#creative-design): Creating visual identities and digital creatives that help brands communicate effectively and maintain a consistent image.
+- [Business & Growth Consulting](https://hafsaashraf1010-commits.github.io/4x-agency/services.html#growth-consulting): Helping businesses understand their challenges, identify growth opportunities, and develop practical strategies.
+
+## Courses
+- [Digital Marketing](https://hafsaashraf1010-commits.github.io/4x-agency/courses/digital-marketing.html): Learn how digital marketing works in the real business world.
+- [E-commerce & Online Business](https://hafsaashraf1010-commits.github.io/4x-agency/courses/ecommerce.html): Understand how to build and manage an online business.
+- [Personal Branding](https://hafsaashraf1010-commits.github.io/4x-agency/courses/personal-branding.html): Build a strong and recognizable personal brand.
+- [Content Creation & Storytelling](https://hafsaashraf1010-commits.github.io/4x-agency/courses/content-storytelling.html): Create meaningful, engaging and strategic content.
+- [Freelancing & Digital Skills](https://hafsaashraf1010-commits.github.io/4x-agency/courses/freelancing.html): Turn digital skills into professional opportunities.
+
+## Consultation
+- 30-Minute Consultation: PKR 2,000. Book at https://hafsaashraf1010-commits.github.io/4x-agency/consultation.html
+- 60-Minute Consultation: PKR 3,000. Book at https://hafsaashraf1010-commits.github.io/4x-agency/consultation.html
+
+## Pages
+- [About Us](https://hafsaashraf1010-commits.github.io/4x-agency/about.html)
+- [Services](https://hafsaashraf1010-commits.github.io/4x-agency/services.html)
+- [Courses & Learning](https://hafsaashraf1010-commits.github.io/4x-agency/courses.html)
+- [Personal Branding](https://hafsaashraf1010-commits.github.io/4x-agency/personal-branding.html)
+- [Content & Creative](https://hafsaashraf1010-commits.github.io/4x-agency/content-creative.html)
+- [Portfolio](https://hafsaashraf1010-commits.github.io/4x-agency/portfolio.html)
+- [Our Process](https://hafsaashraf1010-commits.github.io/4x-agency/process.html)
+- [Tools & Technologies](https://hafsaashraf1010-commits.github.io/4x-agency/tools.html)
+- [Why Choose Us](https://hafsaashraf1010-commits.github.io/4x-agency/why-us.html)
+- [Results](https://hafsaashraf1010-commits.github.io/4x-agency/results.html)
+- [Testimonials](https://hafsaashraf1010-commits.github.io/4x-agency/testimonials.html)
+- [Consultation](https://hafsaashraf1010-commits.github.io/4x-agency/consultation.html)
+- [Contact](https://hafsaashraf1010-commits.github.io/4x-agency/contact.html)

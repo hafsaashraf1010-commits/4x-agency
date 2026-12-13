@@ -7,6 +7,7 @@
    Every booking is stored as "Pending verification" until it is checked manually.
    ===================================================================== */
 (() => {
+  if (/[?&]prerender\b/.test(location.search)) return; // build pass: attached when the built page loads
   const CFG = window.SITE_CONFIG;
   const { PACKAGES } = window.SITE.CONTENT;
   const MAX_BYTES = 5 * 1024 * 1024;

@@ -64,8 +64,24 @@ Key: ✅ complete · 🟡 built, waiting on your content (clearly labelled "to b
 - **All services, courses, process, tools, team, projects, testimonials, numbers:** `content.js`
 - **Images:** put them in `images/` and reference them in `content.js`
 
+## Publishing (GitHub Pages serves the `docs/` folder)
+
+Edit the source files as usual, then rebuild and push. Changes reach the live site only after this:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File build\build.ps1
+```
+
+The build opens every page in headless Edge and saves the finished HTML into `docs/` (readable by search engines and AI crawlers without JavaScript), compiles the styles into `docs/assets/site.css`, and writes `sitemap.xml`, `robots.txt` and `llms.txt`. `seo.js` adds the canonical link, link-preview tags and schema.org data during the build, from the content in `content.js`. Never edit files inside `docs/`: the next build replaces them.
+
+- **Domain:** change `siteUrl` at the top of `site.js`, then rebuild.
+- **Images:** `build/make-images.ps1` makes the founder JPEG and the 1200×630 share image (`build/share-image.html`).
+
 ## Before going live
 
-- ⬜ Replace the Tailwind CDN script with a compiled CSS file (faster loading)
-- ⬜ Compress images
-- ⬜ Connect the form service
+- ✅ Compiled CSS instead of the Tailwind CDN script (13 Dec 2026)
+- ✅ Founder photo compressed (354 KB PNG → 41 KB JPEG)
+- ✅ Form service connected (FormSubmit)
+- ✅ Schema markup, canonical links, link previews, sitemap, robots.txt, llms.txt, 404 page
+- ⬜ Verify the site in Google Search Console and Bing Webmaster Tools, then submit `sitemap.xml`
+- ⬜ Service area (city/country) for the organization schema

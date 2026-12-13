@@ -606,7 +606,7 @@
 
   /* ---------- FAQ list ---------- */
   function faqList(items) {
-    return `<div data-stagger class="space-y-3">
+    return `<div data-stagger data-faq class="space-y-3">
       ${items.map((f) => `
       <details data-acc class="rounded-2xl border border-slate/30 bg-ink/70 backdrop-blur-xl transition open:border-wine/60">
         <summary class="flex items-center justify-between gap-6 p-5 font-semibold sm:p-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-snow">
@@ -786,8 +786,12 @@
         <p data-empty hidden class="py-16 text-center text-snow/60">No projects in this category yet.</p>
       </div>`);
 
-    if (featured) return;
-    const root = [...document.querySelectorAll('[data-portfolio]')].pop();
+    if (featured || /[?&]prerender\b/.test(location.search)) return;
+    R.portfolioFilters([...document.querySelectorAll('[data-portfolio]')].pop());
+  };
+
+  // Category buttons on the Portfolio page. Built pages (data-static) attach them once the page has loaded.
+  R.portfolioFilters = (root) => {
     root.querySelectorAll('[data-filter]').forEach((b) => b.addEventListener('click', () => {
       const cat = b.dataset.filter;
       root.querySelectorAll('[data-filter]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
@@ -967,4 +971,9 @@
     </section>`);
 
   window.R = R;
+  if (document.documentElement.hasAttribute('data-static')) {
+    document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('[data-portfolio]').forEach((root) => {
+      if (root.querySelector('[data-filter]')) R.portfolioFilters(root);
+    }));
+  }
 })();
