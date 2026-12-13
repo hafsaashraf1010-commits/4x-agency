@@ -113,6 +113,22 @@ foreach ($img in ($used | Sort-Object -Unique)) {
   }
 }
 
+# ---------- Version stamps: browsers cache files for 10 minutes, so each link carries ?v=<content hash>
+# and a returning visitor gets the new styles and scripts as soon as they change.
+$md5 = [Security.Cryptography.MD5]::Create()
+$stamp = @{}
+foreach ($f in 'assets/site.css', 'site.js', 'content.js', 'motion.js', 'motion.css', 'booking.js') {
+  $hash = $md5.ComputeHash([IO.File]::ReadAllBytes((Join-Path $Docs $f)))
+  $stamp[$f] = ([BitConverter]::ToString($hash) -replace '-', '').Substring(0, 10).ToLower()
+}
+Get-ChildItem $Docs -Recurse -Filter *.html | ForEach-Object {
+  $h = [IO.File]::ReadAllText($_.FullName, $Utf8)
+  $h = [regex]::Replace($h, '(src|href)="([^"]*?)(assets/site\.css|site\.js|content\.js|motion\.js|motion\.css|booking\.js)"', {
+    param($m) "$($m.Groups[1].Value)=`"$($m.Groups[2].Value)$($m.Groups[3].Value)?v=$($stamp[$m.Groups[3].Value])`""
+  })
+  [IO.File]::WriteAllText($_.FullName, $h, $Utf8)
+}
+
 # ---------- 4. sitemap.xml, robots.txt, llms.txt ----------
 $today = Get-Date -Format 'yyyy-MM-dd'
 $urls = $pages | ForEach-Object { $_.FullName.Substring($Root.Length + 1).Replace('\', '/') } | Where-Object { $_ -ne '404.html' } |
