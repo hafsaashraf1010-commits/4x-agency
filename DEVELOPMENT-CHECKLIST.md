@@ -58,6 +58,9 @@ Key: ✅ complete · 🟡 built, waiting on your content (clearly labelled "to b
 10. ⏳ Real client testimonials (and student testimonials, if any)
 11. ✅ Official logo: browser-tab favicon (transparent ICO + PNG) and Apple/Android home-screen icons (white background). Header and footer show the logo mark: the original in light mode (`images/brand/4x-logo-mark.png`), and in dark mode a reversed version with the black parts in white and the wine X unchanged (`images/brand/4x-logo-mark-reversed.png`, approved 13 Dec 2026). Original kept at `images/4x-logo-original.webp`.
 
+- ✅ Instagram: https://www.instagram.com/4xagency.co/ (13 Dec 2026)
+- Team cards show initials, name and role only; a photo or bio appears automatically once added in `content.js` (`TEAM`).
+
 ## Where to edit
 
 - **Consultation prices & payment details:** `content.js` (`PACKAGES`, `PAYMENT_METHODS`) and `PACKAGES` in `4x-agency-booking-backend/Code.gs` top of `site.js` (`SITE_CONFIG`)

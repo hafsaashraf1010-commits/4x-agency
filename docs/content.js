@@ -692,12 +692,11 @@
         <div class="relative aspect-square overflow-hidden rounded-2xl bg-gradient-to-br from-wine/70 to-slate/60">
           ${m.photo
             ? `<img src="${u(m.photo)}" alt="${esc(m.name)}, ${esc(m.role)}" loading="lazy" class="size-full object-cover transition duration-700 group-hover:scale-105" />`
-            : `<span class="absolute inset-0 grid place-items-center text-5xl font-black text-snow/90">${m.initials}</span>
-               <span class="absolute inset-x-3 bottom-3 text-center">${ph('Photo')}</span>`}
+            : `<span class="absolute inset-0 grid place-items-center text-5xl font-black text-snow/90">${m.initials}</span>`}
         </div>
         <h3 class="mt-5 text-xl font-bold">${m.name}</h3>
         <p class="text-sm text-slate">${m.role}</p>
-        <p class="mt-3 text-sm leading-relaxed text-snow/70">${m.bio ? esc(m.bio) : ph('Short bio')}</p>
+        ${m.bio ? `<p class="mt-3 text-sm leading-relaxed text-snow/70">${esc(m.bio)}</p>` : ''}
       </li>`).join('')}
     </ul>`);
 

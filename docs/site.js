@@ -14,7 +14,7 @@ window.SITE_CONFIG = {
   areaServed: 'Worldwide', // where clients can be, for search engines (schema). e.g. 'Worldwide' or 'Pakistan'
   email: '',         // e.g. 'hello@4xagency.com'
   phone: '',          // e.g. '+92 300 1234567'
-  instagram: '',      // full URL
+  instagram: 'https://www.instagram.com/4xagency.co/',
   linkedin: '',       // full URL
   facebook: '',       // full URL
   // FormSubmit (formsubmit.co): every form on the site is emailed here, including consultation bookings
@@ -491,7 +491,7 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
     const html = `<dl>
       ${row('Email', CFG.email ? link('mailto:' + CFG.email, CFG.email) : placeholder('Email'))}
       ${row('Phone', CFG.phone ? link('tel:' + CFG.phone.replace(/[^\d+]/g, ''), CFG.phone) : placeholder('Phone'))}
-      ${row('Instagram', CFG.instagram ? link(CFG.instagram, 'Instagram', true) : placeholder('Instagram link'))}
+      ${row('Instagram', CFG.instagram ? link(CFG.instagram, '@' + CFG.instagram.replace(/\/+$/, '').split('/').pop(), true) : placeholder('Instagram link'))}
       ${row('LinkedIn', CFG.linkedin ? link(CFG.linkedin, 'LinkedIn', true) : placeholder('LinkedIn link'))}
       ${row('Facebook', CFG.facebook ? link(CFG.facebook, 'Facebook', true) : placeholder('Facebook link'))}
     </dl>`;
