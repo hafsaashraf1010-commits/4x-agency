@@ -172,6 +172,12 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
     html[data-theme="light"] [class~="border-[#ff6b8f]/60"] { border-color: rgb(99 3 38 / 0.45); }
     html[data-theme="light"] [class~="bg-[#ff6b8f]/10"] { background-color: rgb(99 3 38 / 0.06); }
 
+    /* Logo: dark mode keeps the text "4X"; light mode shows the official 4X mark (black 4, wine X) */
+    .logo-mark { display: none; }
+    html[data-theme="light"] .logo-text { display: none; }
+    html[data-theme="light"] .logo-mark { display: inline-block; height: 1.5em; width: auto; vertical-align: -0.34em; margin-right: 0.12em; }
+    html[data-theme="light"] .logo-mark + .text-slate { color: var(--color-snow); letter-spacing: -0.01em; }
+
     /* Theme button: sun in dark mode (switch to light), moon in light mode */
     [data-theme-toggle] svg { position: absolute; transition: transform 0.6s cubic-bezier(0.19, 1, 0.22, 1), opacity 0.35s ease; }
     html:not([data-theme="light"]) [data-theme-toggle] [data-icon="moon"],
@@ -308,7 +314,7 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
     const html = `
       <header data-nav class="fixed inset-x-0 top-0 z-50 border-b border-slate/20 bg-night/60 backdrop-blur-lg">
         <nav aria-label="Main" class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-4">
-          <a href="${url('index.html')}" class="text-lg font-black tracking-tight">4X<span class="text-slate"> Agency</span></a>
+          <a href="${url('index.html')}" class="text-lg font-black tracking-tight"><span class="logo-text">4X</span><img class="logo-mark" src="${url('images/brand/4x-logo-mark.png')}" alt="4X" width="169" height="96"><span class="text-slate"> Agency</span></a>
           <ul class="hidden items-center gap-5 text-sm font-medium text-snow/70 xl:flex">${desktop}</ul>
           <div class="flex items-center gap-3">
             <a href="${url(contact.href)}" data-magnetic
@@ -449,7 +455,7 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
         <div class="mx-auto max-w-6xl px-6 pt-16 pb-10">
           <div class="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.2fr_1.2fr_1.2fr]">
             <div data-stagger>
-              <a href="${url('index.html')}" class="text-2xl font-black tracking-tight">4X<span class="text-slate"> Agency</span></a>
+              <a href="${url('index.html')}" class="text-2xl font-black tracking-tight"><span class="logo-text">4X</span><img class="logo-mark" src="${url('images/brand/4x-logo-mark.png')}" alt="4X" width="169" height="96"><span class="text-slate"> Agency</span></a>
               <p class="mt-4 max-w-xs text-sm leading-relaxed text-snow/60">
                 A digital growth agency helping businesses build their digital presence, strengthen their marketing and grow,
                 with practical courses for people building digital skills.
