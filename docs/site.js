@@ -10,7 +10,7 @@
    ===================================================================== */
 window.SITE_CONFIG = {
   // The live address. Used for search engines (canonical links, sitemap, schema). Change it when the domain is ready.
-  siteUrl: 'https://hafsaashraf1010-commits.github.io/4x-agency/',
+  siteUrl: 'https://4xagency.netlify.app/',
   areaServed: 'Worldwide', // where clients can be, for search engines (schema). e.g. 'Worldwide' or 'Pakistan'
   email: '',         // e.g. 'hello@4xagency.com'
   phone: '',          // e.g. '+92 300 1234567'
