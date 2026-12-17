@@ -19,7 +19,7 @@ Key: ✅ complete · 🟡 built, waiting on your content (clearly labelled "to b
 | Personal Branding (course) | `courses/personal-branding.html` | ✅ same structure, 5 modules · 🟡 course details | Same as above |
 | Content Creation & Storytelling | `courses/content-storytelling.html` | ✅ same structure, 4 modules · 🟡 course details | Same as above |
 | Personal Branding (service) | `personal-branding.html` | ✅ who it's for, 9 ways we help, 5-step process, CTA | — |
-| Portfolio | `portfolio.html` | ✅ case-study cards (objective, strategy, execution, actual results, proof images), 6 categories · 🟡 case-study slots | Approved client projects |
+| Portfolio | `portfolio.html` | ✅ 5 case studies (real estate, skincare, clothing, tech, cosmetics): 6 steps, charts from real results, compact source screenshots with no names or dates. Live 18 Dec 2026 | More approved client projects |
 | Our Process | `process.html` | ✅ 5-step animated timeline | — |
 | Tools & Technologies | `tools.html` | ✅ 12 tools in 4 groups (9 logos, initials for Canva, Photoshop, CapCut) | Optional: logo files for those 3 |
 | Why Choose Us | `why-us.html` | ✅ all 8 reasons | — |
@@ -51,7 +51,7 @@ Key: ✅ complete · 🟡 built, waiting on your content (clearly labelled "to b
 5. ⏳ Team photos and short bios
 6. ⏳ Course details: duration, format, schedule, fee, certificate, instructor (per course)
 7. ⏳ Approved client projects as case studies (brand, category, objective, strategy, execution, actual results, screenshots/proofs)
-8. ➖ Content & Creative page retired (18 Dec 2026): its services were removed; creative samples now go into Portfolio → Creative Work
+8. ➖ Content & Creative page retired (18 Dec 2026): its services were removed
 9. ⏳ Real numbers for Results
 10. ➖ Client testimonials section and page removed (18 Dec 2026, at your request). Student testimonials on the Courses page stay hidden until real ones are added
 11. ✅ Official logo: browser-tab favicon (transparent ICO + PNG) and Apple/Android home-screen icons (white background). Header and footer show the logo mark: the original in light mode (`images/brand/4x-logo-mark.png`), and in dark mode a reversed version with the black parts in white and the wine X unchanged (`images/brand/4x-logo-mark-reversed.png`, approved 13 Dec 2026). Original kept at `images/4x-logo-original.webp`.
@@ -65,7 +65,7 @@ Key: ✅ complete · 🟡 built, waiting on your content (clearly labelled "to b
 - **All services, courses, process, tools, team, projects, testimonials, numbers:** `content.js`
 - **Images:** put them in `images/` and reference them in `content.js`
 
-## Publishing (GitHub Pages serves the `docs/` folder)
+## Publishing (Netlify serves the `docs/` folder from `main`; each push costs 15 of 300 monthly free credits)
 
 Edit the source files as usual, then rebuild and push. Changes reach the live site only after this:
 
