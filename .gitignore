@@ -4,3 +4,7 @@ Thumbs.db
 # Build tool (downloaded by build/build.ps1) and scratch files
 build/bin/
 build/.gen/
+
+# Raw proof materials (not published; turned into case studies first)
+images/work/_incoming/
+docs/images/work/_incoming/

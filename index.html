@@ -11,7 +11,7 @@
   <link rel="manifest" href="site.webmanifest" />
   <meta name="theme-color" content="#0D0907" />
   <title>4X Agency — Digital Growth Agency | Don't Think 2X. Think 4X.</title>
-  <meta name="description" content="4X Agency is a digital growth agency for performance marketing, social media, websites, personal branding and content, with practical courses in digital skills." />
+  <meta name="description" content="4X Agency is a performance-driven digital growth agency: performance marketing and Meta ads, personal branding, digital marketing strategy, e-commerce growth and IT management & technical support, plus practical digital skills courses." />
 
   <script src="site.js"></script>
   <script src="content.js"></script>
@@ -32,75 +32,70 @@
   <script>SITE.header()</script>
 
   <!-- ============ HERO ============ -->
-  <main data-hero-out class="relative z-10 flex min-h-screen flex-col items-center justify-center px-6 text-center">
+  <main data-hero-out class="relative z-10 flex min-h-screen flex-col items-center justify-center px-6 pt-28 pb-16 text-center">
 
     <!-- Interactive dot wave (drawn by motion.js) -->
     <canvas data-wave aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-[62%] w-full"></canvas>
 
     <!-- Badge -->
-    <script>SITE.writeBadge('Welcome', 0, 'mb-8 animate-fade motion-reduce:animate-none')</script>
+    <script>SITE.writeBadge('4X Agency', 0, 'mb-8 animate-fade motion-reduce:animate-none')</script>
 
     <!-- Headline: each word slides up from behind a mask -->
-    <h1 data-split data-split-delay="0.15" class="text-6xl font-black tracking-tight sm:text-8xl md:text-9xl">
-      <span class="m-mask"><span class="m-word">4X</span></span>
-      <span class="m-mask"><span class="m-word"><span class="inline-block pb-[0.2em] -mb-[0.2em] bg-[linear-gradient(110deg,var(--color-snow)_35%,var(--color-slate)_50%,var(--color-snow)_65%)] bg-[length:200%_auto] bg-clip-text text-transparent [animation:shimmer_6s_linear_1.2s_infinite] motion-reduce:animate-none">Agency</span></span></span>
+    <h1 data-split data-split-delay="0.15" class="max-w-5xl text-4xl leading-[1.08] font-black tracking-tight sm:text-6xl lg:text-7xl">
+      <span class="m-mask"><span class="m-word">We</span></span>
+      <span class="m-mask"><span class="m-word">Don’t</span></span>
+      <span class="m-mask"><span class="m-word">Just</span></span>
+      <span class="m-mask"><span class="m-word">Market</span></span>
+      <span class="m-mask"><span class="m-word">Businesses.</span></span>
+      <span class="m-mask"><span class="m-word">We</span></span>
+      <span class="m-mask"><span class="m-word">Build</span></span>
+      <span class="m-mask"><span class="m-word">Their</span></span>
+      <span class="m-mask"><span class="m-word"><span class="inline-block pb-[0.2em] -mb-[0.2em] bg-[linear-gradient(110deg,var(--color-snow)_35%,var(--color-slate)_50%,var(--color-snow)_65%)] bg-[length:200%_auto] bg-clip-text text-transparent [animation:shimmer_6s_linear_1.2s_infinite] motion-reduce:animate-none">Growth.</span></span></span>
     </h1>
 
-    <!-- Tagline -->
-    <p class="mt-6 text-xl font-semibold tracking-wide text-snow/90 sm:text-2xl animate-fade [animation-delay:400ms] motion-reduce:animate-none">
-      Don’t think <span class="text-slate line-through decoration-wine decoration-2">2x</span>,
-      think <span class="text-snow underline decoration-wine decoration-4 underline-offset-4">4x</span>.
+    <!-- Underline bar -->
+    <div data-draw style="--draw-delay: 0.7s" class="mt-7 h-1 w-24 rounded-full bg-gradient-to-r from-wine to-slate"></div>
+
+    <!-- Subheading -->
+    <p class="mt-7 max-w-2xl text-lg leading-relaxed text-snow/80 sm:text-xl animate-fade [animation-delay:400ms] motion-reduce:animate-none">
+      We combine performance marketing, strategic thinking and personal branding to help businesses grow with purpose.
     </p>
 
-    <!-- Underline bar -->
-    <div data-draw style="--draw-delay: 0.7s" class="mt-6 h-1 w-24 rounded-full bg-gradient-to-r from-wine to-slate"></div>
+    <!-- Calls to action -->
+    <div class="mt-10 flex flex-wrap items-center justify-center gap-4 animate-fade [animation-delay:700ms] motion-reduce:animate-none">
+      <script>document.currentScript.replaceWith(document.createRange().createContextualFragment(R.btn(R.u('services.html'), 'Explore Our Services') + R.ghost('#contact', 'Work With Us')))</script>
+    </div>
 
-    <!-- Call to action -->
-    <a href="#contact" data-magnetic
-       class="group relative mt-10 inline-flex items-center gap-2 overflow-hidden rounded-full bg-wine px-8 py-3 font-semibold text-snow shadow-lg shadow-wine/30 transition duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-wine/50 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-snow animate-fade [animation-delay:800ms] motion-reduce:animate-none">
-      <span class="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-snow/25 to-transparent transition-transform duration-700 group-hover:translate-x-full"></span>
-      <span class="relative">Contact us</span>
-      <span class="relative transition-transform duration-300 group-hover:translate-y-1">↓</span>
-    </a>
+    <p class="mt-10 text-sm font-semibold tracking-wide text-snow/60 animate-fade [animation-delay:900ms] motion-reduce:animate-none">
+      Don’t think <span class="text-slate line-through decoration-wine decoration-2">2x</span>, think <span class="text-snow underline decoration-wine decoration-2 underline-offset-4">4x</span>.
+    </p>
   </main>
 
   <!-- ============ HOME SECTIONS (content comes from content.js) ============ -->
   <div class="relative z-10">
 
-    <!-- Introduction -->
-    <section class="mx-auto max-w-4xl px-6 py-28 text-center">
-      <p class="text-xs font-medium tracking-[0.25em] text-slate uppercase">Who we are</p>
-      <p data-scrub class="mt-8 text-2xl leading-snug font-bold tracking-tight text-snow sm:text-4xl">
-        4X Agency is a digital growth agency helping businesses build their digital presence, strengthen their marketing,
-        develop their brands and grow through creative and performance-driven solutions.
-      </p>
-      <p class="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-snow/70">
-        Alongside our agency services, we offer practical courses that help people build digital skills and personal brands,
-        and understand how the digital business world works.
-      </p>
-      <div class="mt-10 flex flex-wrap justify-center gap-4">
-        <script>document.currentScript.replaceWith(document.createRange().createContextualFragment(R.btn(R.u('about.html'), 'About us') + R.ghost(R.u('courses.html'), 'Explore courses')))</script>
-      </div>
-    </section>
+    <!-- Trust / value indicators -->
+    <section class="pb-8"><script>R.trust()</script></section>
 
     <!-- Services overview -->
     <section class="py-20">
-      <script>R.head({ eyebrow: 'Our services', title: 'Eight ways we help you grow' })</script>
+      <script>R.head({ eyebrow: 'Our services', title: 'Five services. One goal: growth.' })</script>
       <script>R.servicesOverview()</script>
       <div class="mt-10 text-center"><script>document.currentScript.replaceWith(document.createRange().createContextualFragment(R.ghost(R.u('services.html'), 'See all services in detail')))</script></div>
     </section>
 
-    <!-- Featured projects -->
+    <!-- Our approach -->
     <section class="py-20">
-      <script>R.head({ eyebrow: 'Featured work', title: 'Selected projects', intro: 'Approved client projects will be featured here.' })</script>
-      <div class="mt-12"><script>R.portfolio({ featured: true })</script></div>
-      <div class="mt-10 text-center"><script>document.currentScript.replaceWith(document.createRange().createContextualFragment(R.ghost(R.u('portfolio.html'), 'View portfolio')))</script></div>
+      <script>R.head({ eyebrow: 'Our approach', title: 'Not Another Agency. A Different Approach to Growth.' })</script>
+      <script>R.approach()</script>
+      <div class="mt-12 text-center"><script>document.currentScript.replaceWith(document.createRange().createContextualFragment(R.ghost(R.u('why-us.html'), 'Why choose 4X Agency')))</script></div>
     </section>
 
-    <!-- Why choose us -->
+    <!-- Featured projects -->
     <section class="py-20">
-      <script>R.head({ eyebrow: 'Why choose 4X Agency', title: 'Strategy first. Growth always.' })</script>
-      <script>R.whyUs({ compact: true })</script>
+      <script>R.head({ eyebrow: 'Our work', title: 'Case studies', intro: 'Real client results, and exactly how we achieved them.' })</script>
+      <div class="mt-12"><script>R.portfolio({ featured: true })</script></div>
+      <div class="mt-10 text-center"><script>document.currentScript.replaceWith(document.createRange().createContextualFragment(R.ghost(R.u('portfolio.html'), 'View portfolio')))</script></div>
     </section>
 
     <!-- Process -->
@@ -112,7 +107,7 @@
 
     <!-- Courses -->
     <section class="py-20">
-      <script>R.head({ eyebrow: 'Courses & learning', title: 'Learn practical digital skills', intro: 'Five programs that teach how digital marketing, e-commerce, personal branding, content and freelancing work in the real world.' })</script>
+      <script>R.head({ eyebrow: 'Courses & learning', title: 'Learn practical digital skills', intro: 'Four programs that teach how digital marketing, e-commerce, personal branding and content work in the real world, with freelancing modules built into the curriculum.' })</script>
       <script>R.courseCards({ compact: true })</script>
       <div class="mt-10 text-center"><script>document.currentScript.replaceWith(document.createRange().createContextualFragment(R.ghost(R.u('courses.html'), 'All courses')))</script></div>
     </section>
@@ -125,13 +120,6 @@
       <script>R.head({ eyebrow: 'Meet our team', title: 'The people behind 4X', intro: 'Founded by Hafsa Ashraf and powered by a dedicated team of professionals, each bringing different skills and perspectives.' })</script>
       <script>R.team()</script>
       <div class="mt-10 text-center"><script>document.currentScript.replaceWith(document.createRange().createContextualFragment(R.ghost(R.u('about.html'), 'Meet the founder')))</script></div>
-    </section>
-
-    <!-- Testimonials -->
-    <section class="py-20">
-      <script>R.head({ eyebrow: 'Testimonials', title: 'What clients say' })</script>
-      <script>R.testimonials({ kind: 'client', slots: 3 })</script>
-      <div class="mt-10 text-center"><script>document.currentScript.replaceWith(document.createRange().createContextualFragment(R.ghost(R.u('testimonials.html'), 'All testimonials')))</script></div>
     </section>
 
     <!-- Call to action -->

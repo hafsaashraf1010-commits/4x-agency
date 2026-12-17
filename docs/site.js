@@ -12,10 +12,10 @@ window.SITE_CONFIG = {
   // The live address. Used for search engines (canonical links, sitemap, schema). Change it when the domain is ready.
   siteUrl: 'https://4xagency.netlify.app/',
   areaServed: 'Worldwide', // where clients can be, for search engines (schema). e.g. 'Worldwide' or 'Pakistan'
-  email: '',         // e.g. 'hello@4xagency.com'
-  phone: '',          // e.g. '+92 300 1234567'
+  email: '',         // none for now: email is hidden everywhere until one is added (18 Dec 2026)
+  phone: '+92 302 4646313',
   instagram: 'https://www.instagram.com/4xagency.co/',
-  linkedin: '',       // full URL
+  linkedin: '',       // not used: 4X Agency has no LinkedIn profile (18 Dec 2026)
   facebook: '',       // full URL
   // FormSubmit (formsubmit.co): every form on the site is emailed here, including consultation bookings
   // with the payment screenshot attached. After you activate it, FormSubmit emails you a random string:
@@ -54,26 +54,21 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
     services:        { href: 'services.html',          label: 'Services',              ready: true  },
     courses:         { href: 'courses.html',           label: 'Courses & Learning',    ready: true  },
     personalBranding:{ href: 'personal-branding.html', label: 'Personal Branding',     ready: true  },
-    contentCreative: { href: 'content-creative.html',  label: 'Content & Creative',    ready: true  },
     portfolio:       { href: 'portfolio.html',         label: 'Portfolio',             ready: true  },
     process:         { href: 'process.html',           label: 'Our Process',           ready: true  },
     tools:           { href: 'tools.html',             label: 'Tools & Technologies',  ready: true  },
     whyUs:           { href: 'why-us.html',            label: 'Why Choose Us',         ready: true  },
     results:         { href: 'results.html',           label: 'Results',               ready: true  },
-    testimonials:    { href: 'testimonials.html',      label: 'Testimonials',          ready: true  },
     consultation:    { href: 'consultation.html',      label: 'Consultation',          ready: true },
     contact:         { href: 'contact.html',           label: 'Contact',               ready: true },
   };
 
   const SERVICES = [
     ['performance-marketing', 'Performance Marketing'],
-    ['social-media-management', 'Social Media Management'],
-    ['website-development', 'Website Development'],
     ['personal-branding', 'Personal Branding'],
-    ['content-creation', 'Content Creation'],
-    ['content-marketing', 'Content Marketing'],
-    ['creative-design', 'Creative & Design Solutions'],
-    ['growth-consulting', 'Business & Growth Consulting'],
+    ['digital-marketing-strategy', 'Digital Marketing Strategy'],
+    ['ecommerce-growth', 'E-commerce Growth'],
+    ['it-management-support', 'IT Management & Technical Support'],
   ];
 
   const COURSES = [
@@ -81,7 +76,6 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
     ['ecommerce', 'E-commerce & Online Business'],
     ['personal-branding', 'Personal Branding'],
     ['content-storytelling', 'Content Creation & Storytelling'],
-    ['freelancing', 'Freelancing & Digital Skills'],
   ];
 
   window.SITE = { ROOT, PAGES, SERVICES, COURSES };
@@ -254,13 +248,11 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
     services:          ['briefcase', 'trending'],
     courses:           ['cap', 'help'],
     personalBranding:  ['sparkles', 'star'],
-    contentCreative:   ['video', 'image'],
     portfolio:         ['folder', 'send'],
     process:           ['compass', 'arrow'],
     tools:             ['wrench', 'layers'],
     whyUs:             ['bulb', 'target'],
     results:           ['award', 'chart'],
-    testimonials:      ['message', 'star'],
     consultation:      ['calendar', 'help'],
     contact:           ['mail', 'phone'],
     // individual course pages
@@ -268,7 +260,6 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
     'course:ecommerce':            ['cart', 'send'],
     'course:personal-branding':    ['user', 'send'],
     'course:content-storytelling': ['pen', 'send'],
-    'course:freelancing':          ['laptop', 'globe'],
   };
   // Which page is this? (matches the file name against PAGES, or the course slug)
   const file = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '');
@@ -346,8 +337,8 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
       <div id="site-menu" data-menu hidden
            class="fixed inset-0 z-40 overflow-y-auto bg-night/95 backdrop-blur-xl">
         <div class="mx-auto grid max-w-6xl content-start gap-12 px-6 pt-28 pb-12 sm:grid-cols-2 lg:grid-cols-3">
-          ${group('Agency', ['home', 'about', 'process', 'whyUs', 'results', 'testimonials'])}
-          ${group('What we do', ['services', 'personalBranding', 'contentCreative', 'portfolio', 'tools'])}
+          ${group('Agency', ['home', 'about', 'process', 'whyUs', 'results'])}
+          ${group('What we do', ['services', 'personalBranding', 'portfolio', 'tools'])}
           ${group('Learn & connect', ['courses', 'consultation', 'contact'])}
           <p class="text-xl font-black tracking-tight text-snow/40 sm:col-span-2 lg:col-span-3">Don’t Think 2X. Think 4X.</p>
         </div>
@@ -442,12 +433,12 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
 
     const quick = ['home', 'about', 'portfolio', 'process', 'whyUs', 'consultation', 'contact'].map((k) => `<li>${pageLink(PAGES[k], linkCls)}</li>`);
 
-    const social = [['Instagram', CFG.instagram], ['LinkedIn', CFG.linkedin], ['Facebook', CFG.facebook]].map(([name, href]) => `<li>${href
+    const social = [['Instagram', CFG.instagram], ['Facebook', CFG.facebook]].map(([name, href]) => `<li>${href
       ? `<a class="${linkCls}" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${name}</a>`
       : placeholder(name + ' link')}</li>`);
 
     const contact = [
-      `<li>${CFG.email ? `<a class="${linkCls}" href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a>` : placeholder('Email')}</li>`,
+      CFG.email ? `<li><a class="${linkCls}" href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a></li>` : '',
       `<li>${CFG.phone ? `<a class="${linkCls}" href="tel:${esc(CFG.phone.replace(/[^\d+]/g, ''))}">${esc(CFG.phone)}</a>` : placeholder('Phone')}</li>`,
       ...social,
     ];
@@ -489,10 +480,9 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
       </div>`;
     const link = (href, text, ext) => `<a class="underline decoration-wine decoration-2 underline-offset-4 transition hover:decoration-slate" href="${esc(href)}" ${ext ? 'target="_blank" rel="noopener noreferrer"' : ''}>${esc(text)}</a>`;
     const html = `<dl>
-      ${row('Email', CFG.email ? link('mailto:' + CFG.email, CFG.email) : placeholder('Email'))}
+      ${CFG.email ? row('Email', link('mailto:' + CFG.email, CFG.email)) : ''}
       ${row('Phone', CFG.phone ? link('tel:' + CFG.phone.replace(/[^\d+]/g, ''), CFG.phone) : placeholder('Phone'))}
       ${row('Instagram', CFG.instagram ? link(CFG.instagram, '@' + CFG.instagram.replace(/\/+$/, '').split('/').pop(), true) : placeholder('Instagram link'))}
-      ${row('LinkedIn', CFG.linkedin ? link(CFG.linkedin, 'LinkedIn', true) : placeholder('LinkedIn link'))}
       ${row('Facebook', CFG.facebook ? link(CFG.facebook, 'Facebook', true) : placeholder('Facebook link'))}
     </dl>`;
     script.ownerDocument.currentScript.replaceWith(fromHtml(html));
@@ -570,7 +560,7 @@ if (SITE_CONFIG.formsubmit && !SITE_CONFIG.formEndpoint) {
 
     const directContact = () => CFG.email
       ? ` Please email us at <a class="underline decoration-wine underline-offset-4" href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a> instead.`
-      : ' Our direct contact details will be added soon.';
+      : (CFG.phone ? ` Please call us on <a class="underline decoration-wine underline-offset-4" href="tel:${esc(CFG.phone.replace(/[^\d+]/g, ''))}">${esc(CFG.phone)}</a> instead.` : ' Please try again in a little while.');
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();

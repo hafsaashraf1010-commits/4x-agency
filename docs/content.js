@@ -16,29 +16,11 @@
     {
       id: 'performance-marketing',
       name: 'Performance Marketing',
-      summary: 'Strategic advertising campaigns designed to reach the right audience, generate leads, and improve business performance.',
-      description: 'We plan, launch and manage advertising campaigns designed to reach the right audience, generate qualified leads and improve business performance. Every campaign starts with a clear strategy and is refined using real performance data, so your budget works harder over time.',
-      includes: ['Meta Ads campaign management', 'Google Ads campaigns', 'Audience research & targeting', 'Campaign strategy & funnel planning', 'Retargeting campaigns', 'Ad creative strategy', 'Performance tracking & optimization'],
-      tools: ['Meta Ads Manager', 'Google Ads', 'Google Analytics 4', 'Google Sheets'],
-      outcomes: ['Reach the people most likely to become customers', 'Generate more qualified leads and enquiries', 'See clearly what your ad spend is returning', 'Campaigns that keep improving through testing'],
-    },
-    {
-      id: 'social-media-management',
-      name: 'Social Media Management',
-      summary: 'Helping businesses establish a consistent online presence through strategic content planning, account management, and audience engagement.',
-      description: 'We help businesses build a consistent, professional presence on social media through strategic content planning, day-to-day account management and genuine audience engagement. Your pages stay active, on-brand and aligned with your business goals.',
-      includes: ['Social media strategy', 'Monthly content calendars', 'Account setup & profile optimization', 'Post scheduling & publishing', 'Community & comment management', 'Brand voice & positioning', 'Monthly performance review'],
-      tools: ['Meta Business Suite', 'Canva', 'CapCut', 'Google Sheets'],
-      outcomes: ['A consistent, recognizable brand presence', 'Stronger engagement with your audience', 'More time to focus on running your business', 'Social channels that support your sales goals'],
-    },
-    {
-      id: 'website-development',
-      name: 'Website Development',
-      summary: 'Building modern, responsive, and user-friendly websites that support business objectives and improve customer experience.',
-      description: 'We build modern, responsive and user-friendly websites and online stores that support your business objectives. From focused landing pages to complete e-commerce stores, every site is built to work on every device and guide visitors toward action.',
-      includes: ['Shopify store setup & design', 'WordPress websites', 'WooCommerce stores', 'Landing pages for campaigns', 'Mobile-responsive design', 'Speed & website optimization', 'Analytics & tracking setup'],
-      tools: ['Shopify', 'WordPress', 'WooCommerce', 'Google Analytics 4'],
-      outcomes: ['A professional website that builds trust', 'A smooth experience for customers on any device', 'Pages designed to turn visitors into enquiries and sales', 'A site you can manage and grow with your business'],
+      summary: 'Advertising campaigns built around measurable business goals, including full Meta Ads management on Facebook and Instagram, plus Google Ads.',
+      description: 'We plan, launch and manage advertising campaigns designed to reach the right audience, generate qualified leads and improve business performance. Meta Ads management (Facebook and Instagram) is at the core of this service: we set up your ad account and pixel, choose the right campaign objective, build audiences, direct the creatives and keep testing. Alongside Meta, we run Google Ads where it fits your goals. Every campaign starts with a clear strategy and is refined using real performance data, so your budget works harder over time.',
+      includes: ['Campaign strategy & funnel planning', 'Meta Ads management (Facebook & Instagram)', 'Ad account & Meta Pixel setup', 'Google Ads campaigns', 'Audience research, custom & lookalike audiences', 'Ad creative & copy direction', 'A/B testing of creatives and audiences', 'Retargeting campaigns', 'Budget management & scaling', 'Conversion tracking setup', 'Performance tracking & optimization', 'Transparent reporting'],
+      tools: ['Meta Ads Manager', 'Meta Business Suite', 'Google Ads', 'Google Analytics 4', 'Google Sheets'],
+      outcomes: ['Reach the people most likely to become customers', 'Generate more qualified leads and enquiries', 'See clearly what your ad spend is returning', 'Budget moved toward what performs best', 'Campaigns that keep improving through testing'],
     },
     {
       id: 'personal-branding',
@@ -51,42 +33,31 @@
       outcomes: ['Clarity on what you stand for and who you serve', 'A brand people recognize and remember', 'Authority and credibility in your field', 'New opportunities that come to you'],
     },
     {
-      id: 'content-creation',
-      name: 'Content Creation',
-      page: 'content-creative.html',
-      summary: 'Developing creative and engaging content that communicates brand value and captures audience attention.',
-      description: 'We develop creative, engaging content that communicates your brand’s value and captures attention. From ideas and scripts to finished visuals and videos, every piece is made with a clear purpose and a clear audience in mind.',
-      includes: ['Content ideation', 'Video scripting', 'Storytelling & messaging', 'Short-form video & Reels content', 'Creative direction', 'Graphic design for social media', 'Repurposing content across platforms'],
-      tools: ['Canva', 'Adobe Photoshop', 'CapCut'],
-      outcomes: ['Content that stops the scroll', 'A clear, consistent brand voice', 'More engagement, saves and shares', 'A steady library of on-brand content'],
+      id: 'digital-marketing-strategy',
+      name: 'Digital Marketing Strategy',
+      summary: 'A clear, practical marketing plan built from your business goals, your audience and your market, before any budget is spent.',
+      description: 'We build a digital marketing strategy around what your business actually needs to achieve. We look at your goals, your audience and your competitors, choose the channels worth your time and money, and turn it all into a step-by-step plan with clear ways to measure progress.',
+      includes: ['Business & marketing goal review', 'Audience & competitor research', 'Channel selection & budget guidance', 'Customer journey & funnel planning', 'Content & campaign roadmap', 'KPIs & measurement plan', 'Marketing audit of what you run today'],
+      tools: ['Google Analytics 4', 'Google Sheets', 'Google Workspace', 'Meta Ads Manager'],
+      outcomes: ['A clear picture of where your marketing stands', 'Priorities you can act on, in the right order', 'Money and time spent on the channels that fit your goals', 'A plan you can measure and adjust'],
     },
     {
-      id: 'content-marketing',
-      name: 'Content Marketing',
-      page: 'content-creative.html',
-      summary: 'Building content strategies that attract the right audience, establish trust, generate engagement, and support long-term business growth.',
-      description: 'We build content strategies that attract the right audience, establish trust and support long-term growth. Instead of posting at random, every piece of content has a job: to inform, to build credibility or to move people closer to buying.',
-      includes: ['Content strategy', 'Audience research', 'Content planning & calendars', 'Content distribution across channels', 'Organic growth strategy', 'Content performance analysis'],
-      tools: ['Google Analytics 4', 'Meta Business Suite', 'Google Sheets', 'Google Workspace'],
-      outcomes: ['Steady organic audience growth', 'Trust and authority in your industry', 'Content that supports sales, not just likes', 'Less reliance on paid advertising over time'],
+      id: 'ecommerce-growth',
+      name: 'E-commerce Growth',
+      summary: 'Helping online stores attract the right customers, convert more of their visitors and grow with healthy margins.',
+      description: 'We help online stores grow by working on the whole path from first click to checkout. We review how your store converts, position your products and offers, run advertising that brings the right buyers, and keep an eye on pricing and profitability so growth makes business sense.',
+      includes: ['Store & conversion review', 'Product & offer positioning', 'Shopify & WooCommerce guidance', 'Paid advertising for online stores', 'Retargeting for visitors and cart abandoners', 'Landing & product page recommendations', 'Analytics & tracking setup', 'Pricing & profitability review'],
+      tools: ['Shopify', 'WooCommerce', 'Meta Ads Manager', 'Google Ads', 'Google Analytics 4'],
+      outcomes: ['A store that is easier to buy from', 'More of the right visitors reaching your products', 'Clear numbers on what each sale is worth to you', 'Growth that is built on profitable sales'],
     },
     {
-      id: 'creative-design',
-      name: 'Creative & Design Solutions',
-      summary: 'Creating visual identities and digital creatives that help brands communicate effectively and maintain a consistent image.',
-      description: 'We create visual identities and digital creatives that help brands communicate clearly and look consistent everywhere they appear. Good design makes your message easier to understand and your brand easier to remember.',
-      includes: ['Brand design & visual identity', 'Ad creatives for Meta & Google', 'Social media graphics', 'Visual communication & presentations', 'Creative strategy', 'Brand guidelines for consistency'],
-      tools: ['Adobe Photoshop', 'Canva'],
-      outcomes: ['A professional, consistent brand image', 'Ads and posts that communicate at a glance', 'Visuals that reflect your brand’s value', 'Design you can reuse across every channel'],
-    },
-    {
-      id: 'growth-consulting',
-      name: 'Business & Growth Consulting',
-      summary: 'Helping businesses understand their challenges, identify growth opportunities, and develop practical strategies.',
-      description: 'We help businesses understand their challenges, spot growth opportunities and turn them into practical, step-by-step strategies. It’s a focused, honest look at what’s working, what isn’t and what to do next.',
-      includes: ['Business & marketing strategy', 'Marketing audits', 'E-commerce consulting', 'Growth planning & roadmaps', 'Conversion optimization', 'Pricing & unit economics review'],
-      tools: ['Google Analytics 4', 'Google Sheets', 'Google Workspace'],
-      outcomes: ['A clear picture of where your business stands', 'Prioritized growth opportunities', 'A practical plan you can act on', 'Better decisions backed by data'],
+      id: 'it-management-support',
+      name: 'IT Management & Technical Support',
+      summary: 'Technical support from our in-house IT developers, so your accounts, website and platforms stay secure and working while you focus on growth.',
+      description: 'Marketing only works when the technology behind it works. Our in-house IT developers support our clients whenever they face a technical problem: securing business accounts, helping when an account is hacked or compromised, guiding account recovery, and troubleshooting website and platform issues. You get one team for both your growth and the technology that supports it.',
+      includes: ['Account security & protection', 'Help with hacked or compromised accounts', 'Account recovery guidance & support', 'Technical troubleshooting', 'Website & platform technical issues', 'General IT support for clients'],
+      tools: ['Meta Business Suite', 'Google Workspace', 'WordPress', 'Shopify'],
+      outcomes: ['Business accounts that are better protected', 'A clear plan of action when something goes wrong', 'Less downtime on your website and platforms', 'One team to call for marketing and technical help'],
     },
   ];
 
@@ -109,10 +80,11 @@
         { title: 'Paid Advertising', summary: 'Setting up and running advertising campaigns on Meta and Google.', topics: ['Meta Ads', 'Google Ads Fundamentals'] },
         { title: 'Campaign Strategy & Management', summary: 'Planning campaigns around business goals and managing them from launch onward.', topics: ['Campaign Strategy', 'Campaign Management'] },
         { title: 'Measuring Results', summary: 'Reading campaign data, finding what works and deciding what to improve.', topics: ['Performance Analysis'] },
+        { title: 'Freelancing with Digital Marketing', summary: 'Turning your marketing skills into freelance work: getting started, building a portfolio and winning your first clients.', topics: ['Freelancing Fundamentals', 'Portfolio Building', 'Client Acquisition', 'Proposal Writing'] },
       ],
-      outcomes: ['Explain how digital marketing supports business goals', 'Research and define a target audience', 'Plan a campaign from goal to launch', 'Set up campaigns on Meta Ads and Google Ads', 'Read campaign results and decide what to improve'],
+      outcomes: ['Explain how digital marketing supports business goals', 'Research and define a target audience', 'Plan a campaign from goal to launch', 'Set up campaigns on Meta Ads and Google Ads', 'Read campaign results and decide what to improve', 'Offer your marketing skills as a freelance service'],
       audience: ['Beginners starting a career in digital marketing', 'Business owners who want to market their own business', 'Students and recent graduates', 'Freelancers adding marketing to their skill set'],
-      skills: ['Audience research', 'Campaign planning', 'Meta Ads', 'Google Ads', 'Social media marketing', 'Performance analysis'],
+      skills: ['Audience research', 'Campaign planning', 'Meta Ads', 'Google Ads', 'Social media marketing', 'Performance analysis', 'Freelancing & client acquisition'],
       details: blankDetails(),
     },
     {
@@ -145,6 +117,7 @@
         { title: 'Content System', summary: 'Turning your expertise into clear content themes and a plan you can keep up.', topics: ['Content Pillars', 'Content Planning'] },
         { title: 'Platforms', summary: 'Presenting your brand on the two platforms where it matters most.', topics: ['Instagram & LinkedIn Branding'] },
         { title: 'Authority & Trust', summary: 'Becoming a credible, trusted voice in your field.', topics: ['Authority Building', 'Building Trust & Credibility'] },
+        { title: 'Personal Branding for Freelancers', summary: 'Using your personal brand to position yourself for clients and bring them to you.', topics: ['Personal Positioning for Clients', 'Attracting Clients Through Your Brand'] },
       ],
       outcomes: ['Define a clear personal brand position', 'Identify your niche and target audience', 'Create content pillars and a content plan', 'Optimize your Instagram and LinkedIn presence', 'Tell your story in a way that builds trust'],
       audience: ['Entrepreneurs and founders', 'Professionals growing their career', 'Freelancers who want to attract clients', 'Aspiring creators'],
@@ -162,27 +135,11 @@
         { title: 'Hooks & Stories', summary: 'Capturing attention in the first seconds and keeping it with a story.', topics: ['Hook Writing', 'Storytelling Frameworks'] },
         { title: 'Video Content', summary: 'Scripting and planning short-form videos and Reels.', topics: ['Video Scripting', 'Short-Form Video Content', 'Reels Strategy'] },
         { title: 'Planning & Direction', summary: 'Organizing content and giving it a consistent creative direction.', topics: ['Content Planning', 'Creative Direction'] },
+        { title: 'Freelancing as a Content Creator', summary: 'Working with clients professionally: building a content portfolio, communicating clearly and running projects smoothly.', topics: ['Content Portfolio Building', 'Client Communication', 'Professional Workflows'] },
       ],
       outcomes: ['Generate a steady stream of content ideas', 'Write hooks that capture attention', 'Structure content with storytelling frameworks', 'Script short-form videos and Reels', 'Plan content with a clear creative direction'],
       audience: ['Aspiring content creators', 'Business owners creating their own content', 'Social media managers and marketers', 'Freelancers offering content services'],
       skills: ['Content ideation', 'Hook writing', 'Storytelling', 'Video scripting', 'Reels strategy', 'Creative direction'],
-      details: blankDetails(),
-    },
-    {
-      slug: 'freelancing',
-      name: 'Freelancing & Digital Skills',
-      inquiry: 'Freelancing & Digital Skills',
-      tagline: 'Turn digital skills into professional opportunities.',
-      intro: 'This course helps you turn digital skills into a professional freelancing practice: choosing and developing your skills, positioning yourself, building a portfolio, finding and winning clients, and working with them professionally.',
-      modules: [
-        { title: 'Getting Started', summary: 'How freelancing works and which skills to build first.', topics: ['Freelancing Fundamentals', 'Skill Development'] },
-        { title: 'Positioning & Portfolio', summary: 'Presenting yourself and your work so clients understand your value.', topics: ['Personal Positioning', 'Portfolio Building'] },
-        { title: 'Winning Clients', summary: 'Finding the right clients and writing proposals that get responses.', topics: ['Client Acquisition', 'Proposal Writing'] },
-        { title: 'Working Professionally', summary: 'Communicating clearly and running projects smoothly.', topics: ['Client Communication', 'Professional Workflows'] },
-      ],
-      outcomes: ['Understand how freelancing works in practice', 'Choose and develop a marketable skill', 'Build a portfolio that shows your value', 'Find clients and write strong proposals', 'Communicate and manage projects professionally'],
-      audience: ['Students and graduates', 'Professionals exploring freelance work', 'People building their first digital skills', 'Beginner freelancers who want more clients'],
-      skills: ['Portfolio building', 'Client acquisition', 'Proposal writing', 'Client communication', 'Personal positioning', 'Workflow management'],
       details: blankDetails(),
     },
   ];
@@ -248,23 +205,272 @@
      6. TEAM  ✏️ add `photo` (e.g. 'images/laiqa.jpg') and `bio` when ready
      ================================================================= */
   const TEAM = [
-    { name: 'Laiqa', role: 'Content Strategist', initials: 'L', photo: '', bio: '' },
-    { name: 'Zeeshan', role: 'IT Developer & Marketer', initials: 'Z', photo: '', bio: '' },
-    { name: 'Hafsa Asif', role: 'Graphic Designer & Storyteller', initials: 'HA', photo: '', bio: '' },
-    { name: 'Fatima Ashraf', role: 'Creative Strategist', initials: 'FA', photo: '', bio: '' },
+    { name: 'Hafsa Ashraf', role: 'Founder', initials: 'HA', photo: 'images/hafsa-ashraf.jpg', bio: '' },
+    { name: 'Laiqa', role: 'Content Strategist', initials: 'L', photo: 'images/team/laiqa.jpg', bio: '' },
+    { name: 'Fatima', role: 'Creative Strategist', initials: 'F', photo: 'images/team/fatima.jpg', bio: '' },
+    { name: 'Hafsa Asif', role: 'Graphic Designer', initials: 'HA', photo: 'images/team/hafsa-asif.jpg', bio: '' },
+    { name: 'Zeeshan', role: 'Marketer', initials: 'Z', photo: 'images/team/zeeshan.jpg', bio: '' },
   ];
 
   /* =================================================================
      7. PORTFOLIO  ✏️ approved client projects only (no personal/family brands)
-     Each project: { title, category, industry, description, images: ['images/work/x.jpg'], services: [], results: '' }
-     `category` must be one of PORTFOLIO_CATEGORIES.
+     PRIVACY: never show a client's name, personal details or dates. Proof images are cropped/pixelated first.
+     Each project: { id, type (section it appears in), title, client (generic, e.g. 'Real estate agency'), industry,
+       services: [], highlights: [{ value, label }], overview, objective, challenge, strategy, execution, results
+       (text or list; empty shows "to be confirmed"), proofs: [{ src, full (optional larger image), caption }],
+       stackProofs (true = one proof per row, for wide screenshots), cover (home card images) }
+     Every number below is read from the client's own ad-account screenshots.
      ================================================================= */
-  const PORTFOLIO_CATEGORIES = ['Website Development', 'Performance Marketing', 'Social Media Management', 'Personal Branding', 'Graphic Design', 'Content Creation', 'Brand Strategy'];
-  const PROJECTS = [];
+  const PORTFOLIO_CATEGORIES = ['Lead Generation', 'E-commerce Sales', 'Content & Reels'];
+  const PROJECTS = [
+    {
+      id: 'real-estate-lead-generation',
+      visuals: [
+        { kind: 'bars', title: 'Conversations started per boost', sub: '8 boosts aimed at conversations · about PKR 23,800 in total ad spend', unit: 'conversations',
+          items: [
+            { label: 'Boost 1', value: 80, note: 'PKR 2,830 spent' }, { label: 'Boost 2', value: 43, note: 'PKR 1,479 spent' },
+            { label: 'Boost 3', value: 40, note: 'PKR 2,764 spent' }, { label: 'Boost 4', value: 26, note: 'PKR 4,219 spent' },
+            { label: 'Boost 5', value: 21, note: 'PKR 4,238 spent' }, { label: 'Boost 6', value: 16, note: 'PKR 4,249 spent' },
+            { label: 'Boost 7', value: 13, note: 'PKR 2,676 spent' }, { label: 'Boost 8', value: 10, note: 'PKR 1,324 spent' },
+          ],
+          footer: 'Each bar is one boost. Figures are read from the screenshots below.' },
+      ],
+      cover: ['images/work/real-estate/past-ads-2.jpg', 'images/work/real-estate/past-ads-1.jpg'],
+      type: 'Lead Generation',
+      title: 'Turning property posts into buyer and tenant conversations',
+      client: 'Real estate agency',
+      industry: 'Real estate',
+      services: ['Performance Marketing', 'Meta Ads', 'Content & Reels'],
+      highlights: [
+        { value: '249', label: 'Messaging conversations started' },
+        { value: '~PKR 95', label: 'Average cost per conversation' },
+        { value: '80', label: 'Conversations from one boost of PKR 2,830' },
+        { value: '8.7M', label: 'Views on the top reel created by 4X' },
+      ],
+      overview: 'A real estate agency with homes for sale, homes for rent, plots and commercial property. Its listings are shared on Instagram, where interested buyers and tenants get in touch by message.',
+      objective: 'Get interested buyers and tenants to start a conversation by message, straight from individual property posts, while keeping the cost of each conversation low.',
+      challenge: 'The agency’s ad spend was high. It needed more enquiries from property posts without spending more on every new conversation.',
+      strategy: [
+        'Promote each property as its own ad, so every ad speaks to one specific listing.',
+        'Optimise the ads for messaging conversations, so an interested person can enquire in one tap.',
+        'Choose audiences through targeting, with a separate audience for rental listings.',
+        'Use one boost for profile visits, to bring new people to the account itself.',
+        'Create short-form property reels to build reach and attention alongside the ads.',
+      ],
+      execution: [
+        'Nine boosted property posts covering houses for sale, houses for rent, a plot and a commercial plaza.',
+        'Budgets of roughly PKR 2,800 to 4,250 per boost.',
+        'A rental-specific audience for the house-for-rent listing.',
+        'Short-form property reels created by 4X for the account.',
+        'Results tracked per boost: views, conversations started and spend.',
+      ],
+      results: [
+        '249 messaging conversations started across eight boosts, for about PKR 23,800 in total ad spend.',
+        'An average of about PKR 95 per conversation.',
+        'The best boost started 80 conversations for PKR 2,830, about PKR 35 each.',
+        '88K+ views across the boosted posts, and 75 profile visits from a separate boost.',
+        'Reels created by 4X reached 8.7M, 5.5M and 1.1M views.',
+      ],
+      proofs: [
+        { src: 'images/work/real-estate/boost-2.jpg', label: 'Boost result', caption: 'The best boost: 80 conversations started for PKR 2,830.' },
+        { src: 'images/work/real-estate/past-ads-1.jpg', label: 'Past ads', caption: 'Completed boosts with views, conversations and spend.' },
+        { src: 'images/work/real-estate/past-ads-2.jpg', label: 'Past ads', caption: 'More completed boosts, including the profile-visits boost.' },
+        { src: 'images/work/real-estate/reels.jpg', label: 'Instagram reels', caption: 'Property reels created by 4X, with their view counts.' },
+      ],
+    },
+    {
+      id: 'skincare-sales-funnel',
+      visuals: [
+        { kind: 'funnel', title: 'Purchases at each stage of the funnel', unit: 'purchases',
+          items: [
+            { label: 'Top of funnel · new audiences', value: 923, note: 'Rs 147,862 spent · Rs 160 per purchase · 411,236 people reached' },
+            { label: 'Retargeting · interested visitors', value: 607, note: 'Rs 97,214 spent · Rs 160 per purchase · 248,502 people reached' },
+            { label: 'Bottom of funnel · repeat buyers', value: 313, note: 'Rs 50,326 spent · Rs 161 per purchase · 137,918 people reached' },
+          ],
+          footer: 'In total: 1,843 purchases for Rs 295,402, an average of about Rs 160 per purchase.' },
+      ],
+      type: 'E-commerce Sales',
+      title: 'A three-stage sales funnel for a skincare brand',
+      client: 'Skincare brand',
+      industry: 'Skincare',
+      services: ['Performance Marketing', 'Meta Ads', 'E-commerce Growth'],
+      highlights: [
+        { value: '1,843', label: 'Purchases from three campaigns' },
+        { value: '~Rs 160', label: 'Average cost per purchase' },
+        { value: '653K+', label: 'People reached' },
+        { value: '313', label: 'Purchases from repeat buyers' },
+      ],
+      overview: 'A skincare brand that sells its products online.',
+      objective: 'Drive online purchases from both first-time buyers and returning customers, at a controlled cost per purchase.',
+      challenge: 'Sales were low. The brand needed a steady flow of online orders, from new customers and from people who had already bought.',
+      strategy: [
+        'Build a full funnel of three sales campaigns instead of relying on a single ad.',
+        'Top of funnel (TOF): reach new people who have not bought yet.',
+        'Retargeting: bring back people who have already shown interest.',
+        'Bottom of funnel (BOF): sell again to existing customers.',
+        'Optimise every campaign for purchases, so the budget follows real buying behaviour.',
+      ],
+      execution: [
+        'Three Meta sales campaigns running side by side: TOF, Retargeting and Repeat Buyers.',
+        'Budget split across the stages: about Rs 147.9K on new audiences, Rs 97.2K on retargeting and Rs 50.3K on repeat buyers.',
+        'Cost per purchase tracked for each campaign.',
+      ],
+      results: [
+        '1,843 purchases from three campaigns, for Rs 295,402 in total ad spend.',
+        'An average of about Rs 160 per purchase, held almost level across all three stages.',
+        '923 purchases from new audiences, 607 from retargeting and 313 from repeat buyers.',
+        '653,982 people reached, with 2.29M impressions.',
+      ],
+      proofs: [
+        { src: 'images/work/skincare/sales-funnel.jpg', caption: 'The three sales campaigns in Meta Ads Manager, with purchases, reach, cost per purchase and spend.' },
+      ],
+    },
+    {
+      id: 'clothing-website-sales',
+      visuals: [
+        { kind: 'return', title: 'What every PKR 1 of ad spend brought back', spentLabel: 'PKR 1', backLabel: 'about PKR 5.30', back: 5.3,
+          note: 'Purchase ROAS of 5.30, as reported in Meta Ads Manager.' },
+      ],
+      type: 'E-commerce Sales',
+      title: 'Website sales for a clothing brand at a 5.3x return on ad spend',
+      client: 'Clothing brand',
+      industry: 'Clothing',
+      services: ['Performance Marketing', 'Meta Ads', 'E-commerce Growth'],
+      highlights: [
+        { value: '5.30', label: 'Purchase ROAS (return on ad spend)' },
+        { value: '19', label: 'Website purchases' },
+        { value: '~PKR 217', label: 'Cost per website purchase' },
+        { value: '2.24%', label: 'Link click-through rate' },
+      ],
+      overview: 'A clothing brand that sells through its own website.',
+      objective: 'Drive purchases on the brand’s website, so that ad spend comes back as more sales.',
+      challenge: 'The brand’s website had zero sales. It needed to start getting online orders.',
+      strategy: [
+        'Run a sales campaign optimised for website purchases.',
+        'Keep the daily budget controlled at Rs 600.',
+        'Keep ad frequency low (1.22), so the ads kept reaching new people instead of showing the same people the same ad again and again.',
+        'Use ads that earn clicks, measured by click-through rate and cost per click.',
+      ],
+      execution: [
+        'A Meta sales campaign at Rs 600 per day, with about PKR 4,119 spent in total.',
+        'Ads shown to 14,154 people, with 17,251 impressions.',
+        'Clicks, cost per click and website purchases tracked in Ads Manager.',
+      ],
+      results: [
+        '19 website purchases at about PKR 217 each.',
+        'A purchase ROAS of 5.30: every PKR 1 spent on ads brought back about PKR 5.30 in sales.',
+        '386 link clicks at a 2.24% link click-through rate, about PKR 10.67 per click.',
+        '14,154 people reached for about PKR 4,119.',
+      ],
+      proofs: [
+        { src: 'images/work/clothing/campaign-results.jpg', whole: true, caption: 'Campaign results in Meta Ads Manager: purchases, cost per purchase, reach, clicks and ROAS.' },
+      ],
+    },
+    {
+      id: 'tech-website-sales',
+      visuals: [
+        { kind: 'return', title: 'What every Rs 1 of ad spend brought back', spentLabel: 'Rs 1', backLabel: 'about Rs 12.56', back: 12.56,
+          note: 'Overall purchase ROAS of 12.56, as reported in Meta Ads Manager.' },
+        { kind: 'bars', title: 'Return on ad spend by campaign line', unit: 'ROAS',
+          items: [
+            { label: 'Line 1', value: 16.46, note: 'Rs 38,186 in purchase value' },
+            { label: 'Line 2', value: 12.64, note: 'Rs 161,691 in purchase value' },
+            { label: 'Line 3', value: 9.35, note: 'Rs 28,995 in purchase value' },
+            { label: 'All lines combined', value: 12.56, note: 'Rs 228,872 in purchase value' },
+          ] },
+      ],
+      stackProofs: true,
+      type: 'E-commerce Sales',
+      title: 'A 12.56x return on ad spend for a tech business',
+      client: 'Tech business',
+      industry: 'Tech',
+      services: ['Performance Marketing', 'Meta Ads', 'E-commerce Growth'],
+      highlights: [
+        { value: '12.56', label: 'Purchase ROAS (return on ad spend)' },
+        { value: 'Rs 228K+', label: 'In purchase value' },
+        { value: '77', label: 'Website purchases' },
+        { value: '~Rs 237', label: 'Average cost per purchase' },
+      ],
+      overview: 'A tech business that sells online through its website.',
+      objective: 'Drive purchases on the website, with a strong return on every rupee spent on ads.',
+      challenge: 'The business was getting only 1 to 2 orders. It needed a steady flow of online sales.',
+      strategy: [
+        'Run Meta sales campaigns optimised for website purchases.',
+        'Judge every line of the account by its return on ad spend (ROAS) and purchase value, not only by clicks.',
+      ],
+      execution: [
+        'Three campaign lines tracked side by side in Ads Manager: purchases, cost per purchase, ROAS and purchase value.',
+        'About Rs 18.2K spent in total (77 purchases at about Rs 237 each).',
+      ],
+      results: [
+        '77 website purchases at about Rs 237 each.',
+        'Rs 228,872 in purchase value.',
+        'An overall ROAS of 12.56: every Rs 1 spent on ads brought back about Rs 12.56 in sales.',
+        'The strongest line reached a ROAS of 16.46, and the largest one brought in Rs 161,691 at a ROAS of 12.64.',
+      ],
+      proofs: [
+        { src: 'images/work/tech/purchases-and-roas.jpg', caption: 'Website purchases, cost per purchase and ROAS in Meta Ads Manager.' },
+        { src: 'images/work/tech/purchase-value.jpg', caption: 'Purchase value for each line and in total.' },
+      ],
+    },
+    {
+      id: 'cosmetics-website-sales',
+      stackProofs: true,
+      type: 'E-commerce Sales',
+      title: 'A 3.22x return on ad spend for a cosmetics business',
+      client: 'Cosmetics business',
+      industry: 'Cosmetics',
+      services: ['Performance Marketing', 'Meta Ads', 'E-commerce Growth'],
+      visuals: [
+        { kind: 'return', title: 'What every AED 1 of ad spend brought back', spentLabel: 'AED 1', backLabel: 'about AED 3.22', back: 3.22,
+          note: 'Overall purchase ROAS of 3.22, as reported in Meta Ads Manager.' },
+        { kind: 'bars', title: 'Return on ad spend by campaign line', sub: 'The ten lines visible in the screenshot', unit: 'ROAS',
+          items: [
+            { label: 'Line 1', value: 4.73, note: '15 website purchases' },
+            { label: 'Line 2', value: 8.06, note: '11 website purchases' },
+            { label: 'Line 3', value: 4.84, note: '11 website purchases' },
+            { label: 'Line 4', value: 4.29, note: '10 website purchases' },
+            { label: 'Line 5', value: 3.31, note: '10 website purchases' },
+            { label: 'Line 6', value: 4.05, note: '10 website purchases' },
+            { label: 'Line 7', value: 3.31, note: '10 website purchases' },
+            { label: 'Line 8', value: 3.77, note: '9 website purchases' },
+            { label: 'Line 9', value: 4.93, note: '9 website purchases' },
+            { label: 'Line 10', value: 2.99, note: '9 website purchases' },
+          ],
+          footer: 'The total row in Ads Manager covers every line: 199 website purchases.' },
+      ],
+      highlights: [
+        { value: '3.22', label: 'Purchase ROAS (return on ad spend)' },
+        { value: '199', label: 'Website purchases' },
+        { value: 'AED 17.1K', label: 'In purchase value' },
+        { value: '8.06', label: 'ROAS on the strongest visible line' },
+      ],
+      overview: 'A cosmetics business that sells online through its website.',
+      objective: 'Drive website purchases, with every line of the account earning back more than it spends.',
+      challenge: 'The business had been struggling for a long time to get online sales. It needed a steady flow of website orders.',
+      strategy: [
+        'Run Meta sales campaigns optimised for website purchases.',
+        'Split the account into many campaign lines, and judge each one by its return on ad spend (ROAS) and purchase value.',
+      ],
+      execution: [
+        'Many campaign lines running side by side, each with its own daily budget.',
+        'Purchases, purchase value and ROAS tracked for every line in Ads Manager.',
+      ],
+      results: [
+        '199 website purchases in total.',
+        'AED 17,112.90 in purchase value.',
+        'An overall ROAS of 3.22: every AED 1 spent on ads brought back about AED 3.22 in sales.',
+        'Every one of the ten visible lines returned more than it cost, with the strongest reaching a ROAS of 8.06.',
+      ],
+      proofs: [
+        { src: 'images/work/cosmetics/purchases-and-roas.jpg', caption: 'Website purchases, purchase value and ROAS for each line, with the total row.' },
+      ],
+    },
+  ];
 
   /* =================================================================
      8. TESTIMONIALS  ✏️ real feedback only
-     Client: { quote, name, company, project, photo }   Student: { quote, name, course, photo }
+     Client: { quote, name, company, project, photo, logo, video }   Student: { quote, name, course, photo }
      ================================================================= */
   const TESTIMONIALS = [];
   const STUDENT_TESTIMONIALS = [];
@@ -426,7 +632,7 @@
         <article data-stack data-spotlight class="${CARD} p-8 sm:p-12">
           <div class="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-start">
             <div class="max-w-3xl">
-              <p class="font-black text-slate">${pad(i + 1)} <span class="text-snow/30">/ ${pad(SERVICES.length)}</span></p>
+              <div class="flex items-center gap-4"><span class="grid size-14 place-items-center rounded-2xl bg-wine/30 text-snow ring-1 ring-wine/70">${serviceIcon(s.id, "size-7")}</span><p class="font-black text-slate">${pad(i + 1)} <span class="text-snow/30">/ ${pad(SERVICES.length)}</span></p></div>
               <h2 id="${s.id}-title" data-split class="mt-3 text-3xl font-black tracking-tight sm:text-5xl">${masked(s.name)}</h2>
               <p class="mt-6 text-lg leading-relaxed text-snow/75">${s.description}</p>
             </div>
@@ -457,23 +663,81 @@
     </div>`);
 
   /* ---------- Services: compact overview (Home) ---------- */
+  // Simple line icons, one per service (stroke follows the text colour).
+  const SERVICE_ICONS = {
+    'performance-marketing': '<path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/>',
+    'personal-branding': '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+    'digital-marketing-strategy': '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+    'ecommerce-growth': '<path d="M3 4h2l2.4 11h11.2L21 8H6.2"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/>',
+    'it-management-support': '<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+  };
+  const serviceIcon = (id, cls = 'size-6') => `<svg aria-hidden="true" class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${SERVICE_ICONS[id] || SERVICE_ICONS['digital-marketing-strategy']}</svg>`;
+  R.serviceIcon = serviceIcon;
   R.servicesOverview = () => out(`
-    <ul data-stagger class="mx-auto mt-14 grid max-w-6xl gap-4 px-6 sm:grid-cols-2 lg:grid-cols-4">
+    <ul data-stagger class="mx-auto mt-14 flex max-w-6xl flex-wrap justify-center gap-4 px-6">
       ${SERVICES.map((s, i) => `
-      <li>
+      <li class="w-full sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.667rem)]">
         <a href="${u('services.html#' + s.id)}" data-spotlight
            class="group flex h-full flex-col rounded-2xl border border-slate/30 bg-ink/70 p-6 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-wine/70 hover:shadow-xl hover:shadow-wine/20">
-          <span class="text-sm font-black text-slate">${pad(i + 1)}</span>
-          <span class="mt-3 text-lg font-bold">${s.name}</span>
+          <span class="flex items-center justify-between">
+            <span class="grid size-12 place-items-center rounded-xl bg-wine/30 text-snow ring-1 ring-wine/70 transition duration-300 group-hover:bg-wine">${serviceIcon(s.id)}</span>
+            <span class="text-sm font-black text-slate">${pad(i + 1)}</span>
+          </span>
+          <span class="mt-5 text-lg leading-snug font-bold">${s.name}</span>
           <span class="mt-2 flex-1 text-sm leading-relaxed text-snow/60">${s.summary}</span>
           <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-snow/80 transition group-hover:text-snow">Explore <span class="transition-transform duration-300 group-hover:translate-x-1">→</span></span>
         </a>
       </li>`).join('')}
     </ul>`);
 
+  /* ---------- Trust / value strip (Home, under the hero) ---------- */
+  const TRUST = ['Performance-Driven Marketing', 'Strategic Brand Building', 'Data-Backed Decisions', 'Transparent Reporting'];
+  R.trust = () => out(`
+    <ul data-stagger aria-label="What we stand for" class="mx-auto grid max-w-6xl gap-3 px-6 sm:grid-cols-2 lg:grid-cols-4">
+      ${TRUST.map((t) => `
+      <li class="flex items-center gap-3.5 rounded-2xl border border-slate/30 bg-ink/70 px-5 py-4 backdrop-blur-xl transition duration-300 hover:-translate-y-0.5 hover:border-wine/70">
+        <span aria-hidden="true" class="grid size-9 shrink-0 place-items-center rounded-full bg-wine/40 text-sm text-snow ring-1 ring-wine">✓</span>
+        <span class="font-semibold leading-snug">${t}</span>
+      </li>`).join('')}
+    </ul>`);
+
+  /* ---------- Our approach: typical agency vs 4X Agency (Home) ---------- */
+  const APPROACH = [
+    { topic: 'Strategy', other: 'One-size-fits-all packages and generic plans', ours: 'Strategies built around your actual business objectives' },
+    { topic: 'Marketing', other: 'Busy activity measured in posts, likes and impressions', ours: 'Performance-focused marketing that aims at leads and sales' },
+    { topic: 'Decisions', other: 'Choices made on instinct or habit', ours: 'Data-driven decisions, backed by what the numbers show' },
+    { topic: 'Optimization', other: 'Set it up and hope it works', ours: 'Continuous campaign optimization, week after week' },
+    { topic: 'Reporting', other: 'Vague updates and jargon-heavy reports', ours: 'Transparent reporting and insights you can act on' },
+    { topic: 'Horizon', other: 'Quick wins and short-term thinking', ours: 'Brands built with a long-term growth perspective' },
+  ];
+  R.approach = () => out(`
+    <div class="mx-auto mt-14 max-w-5xl px-6">
+      <p data-scrub class="mx-auto max-w-3xl text-center text-xl leading-relaxed font-semibold text-snow/85 sm:text-2xl">
+        Many agencies offer a broad range of services. Our primary focus is
+        <span class="underline decoration-wine decoration-4 underline-offset-4">performance marketing, personal branding and business growth</span>.
+      </p>
+      <div class="mt-12 grid gap-4 md:grid-cols-2 md:gap-6">
+        <div class="hidden rounded-2xl border border-dashed border-slate/50 px-6 py-4 text-center text-sm font-semibold tracking-[0.2em] text-slate uppercase md:block">A typical agency</div>
+        <div class="hidden rounded-2xl border border-wine bg-wine/30 px-6 py-4 text-center text-sm font-semibold tracking-[0.2em] text-snow uppercase md:block">4X Agency</div>
+      </div>
+      <ul data-stagger class="mt-4 space-y-4 md:mt-4">
+        ${APPROACH.map((a) => `
+        <li class="grid gap-3 md:grid-cols-2 md:gap-6">
+          <div class="flex gap-4 rounded-2xl border border-dashed border-slate/40 bg-ink/40 p-5 text-snow/60">
+            <span aria-hidden="true" class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full border border-slate/50 text-xs text-slate">✕</span>
+            <div><p class="${EYEBROW} md:hidden">A typical agency · ${a.topic}</p><p class="mt-1 md:mt-0">${a.other}</p></div>
+          </div>
+          <div data-spotlight class="flex gap-4 rounded-2xl border border-wine/70 bg-wine/20 p-5 shadow-lg shadow-wine/10 backdrop-blur-xl">
+            <span aria-hidden="true" class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-wine text-xs text-snow ring-1 ring-snow/30">✓</span>
+            <div><p class="text-xs font-medium tracking-[0.25em] text-snow/70 uppercase md:hidden">4X Agency · ${a.topic}</p><p class="mt-1 font-semibold text-snow md:mt-0">${a.ours}</p></div>
+          </div>
+        </li>`).join('')}
+      </ul>
+    </div>`);
+
   /* ---------- Courses: cards ---------- */
   R.courseCards = ({ compact = false } = {}) => out(`
-    <ul data-stagger class="mx-auto mt-14 grid max-w-6xl gap-5 px-6 ${compact ? 'sm:grid-cols-2 lg:grid-cols-3' : 'md:grid-cols-2'}">
+    <ul data-stagger class="mx-auto mt-14 grid max-w-6xl gap-5 px-6 ${compact ? 'sm:grid-cols-2 lg:grid-cols-4' : 'md:grid-cols-2'}">
       ${COURSES.map((c, i) => {
         const topics = c.modules.flatMap((m) => m.topics);
         const shown = topics.slice(0, compact ? 3 : 5);
@@ -484,6 +748,7 @@
           <h3 class="mt-3 text-2xl font-black tracking-tight">${c.name}</h3>
           <p class="mt-3 text-snow/70">${compact ? c.tagline : c.intro}</p>
           <p class="mt-5 text-sm font-semibold text-slate">${c.modules.length} modules · ${topics.length} topics</p>
+          ${c.modules.some((m) => /freelanc/i.test(m.title)) ? `<p class="mt-3 inline-flex w-fit items-center gap-2 rounded-full border border-wine/70 bg-wine/20 px-3 py-1 text-xs font-semibold text-snow"><span aria-hidden="true">✓</span>Includes a freelancing module</p>` : ""}
           <ul class="mt-3 flex flex-wrap gap-2">
             ${shown.map((t) => `<li class="${CHIP} text-xs">${t}</li>`).join('')}
             ${topics.length > shown.length ? `<li class="${CHIP} text-xs text-slate">+${topics.length - shown.length} more</li>` : ''}
@@ -686,12 +951,12 @@
 
   /* ---------- Team ---------- */
   R.team = () => out(`
-    <ul data-stagger class="mx-auto mt-12 grid max-w-6xl gap-5 px-6 sm:grid-cols-2 lg:grid-cols-4">
+    <ul data-stagger class="mx-auto mt-12 flex max-w-6xl flex-wrap justify-center gap-5 px-6">
       ${TEAM.map((m) => `
-      <li data-spotlight class="group flex flex-col rounded-3xl border border-slate/30 bg-ink/70 p-6 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-wine/70 hover:shadow-xl hover:shadow-wine/20">
+      <li data-spotlight class="group flex w-full flex-col rounded-3xl border border-slate/30 bg-ink/70 p-6 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-wine/70 hover:shadow-xl hover:shadow-wine/20 sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.84rem)]">
         <div class="relative aspect-square overflow-hidden rounded-2xl bg-gradient-to-br from-wine/70 to-slate/60">
           ${m.photo
-            ? `<img src="${u(m.photo)}" alt="${esc(m.name)}, ${esc(m.role)}" loading="lazy" class="size-full object-cover transition duration-700 group-hover:scale-105" />`
+            ? `<img src="${u(m.photo)}" alt="${esc(m.name)}, ${esc(m.role)}" loading="lazy" class="size-full object-cover object-top transition duration-700 group-hover:scale-105" />`
             : `<span class="absolute inset-0 grid place-items-center text-5xl font-black text-snow/90">${m.initials}</span>`}
         </div>
         <h3 class="mt-5 text-xl font-bold">${m.name}</h3>
@@ -703,28 +968,40 @@
   /* ---------- Testimonials ---------- */
   R.testimonials = ({ kind = 'client', slots = 3 } = {}) => {
     const list = kind === 'student' ? STUDENT_TESTIMONIALS : TESTIMONIALS;
+    const initialsOf = (n) => String(n || '').split(/\s+/).filter(Boolean).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
+    const avatar = (t) => t.photo
+      ? `<img src="${u(t.photo)}" alt="${esc(t.name)}" class="size-12 shrink-0 rounded-full object-cover ring-2 ring-wine/60" loading="lazy" />`
+      : `<span aria-hidden="true" class="grid size-12 shrink-0 place-items-center rounded-full bg-gradient-to-br from-wine to-slate text-sm font-black">${esc(initialsOf(t.name))}</span>`;
     const card = (t) => `
-      <li data-spotlight class="flex h-full flex-col rounded-3xl border border-slate/30 bg-ink/70 p-7 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-wine/70">
-        <span aria-hidden="true" class="text-5xl leading-none font-black text-wine">“</span>
-        <blockquote class="mt-2 flex-1 text-snow/85">${esc(t.quote)}</blockquote>
-        <div class="mt-6 flex items-center gap-3 border-t border-slate/20 pt-5">
-          ${t.photo ? `<img src="${u(t.photo)}" alt="" class="size-11 rounded-full object-cover" loading="lazy" />` : ''}
-          <div>
+      <li data-spotlight class="relative flex h-full flex-col overflow-hidden rounded-3xl border border-slate/30 bg-ink/70 p-7 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-wine/70 hover:shadow-xl hover:shadow-wine/20">
+        <span aria-hidden="true" class="pointer-events-none absolute -top-3 right-5 text-[8rem] leading-none font-black text-wine/20 select-none">”</span>
+        ${t.video ? `<div class="relative mb-5 overflow-hidden rounded-2xl bg-night ring-1 ring-slate/30">${/\.(mp4|webm|mov)(\?|$)/i.test(t.video)
+          ? `<video src="${u(t.video)}" controls preload="metadata" playsinline class="aspect-video w-full"></video>`
+          : `<iframe src="${esc(t.video)}" title="Video testimonial from ${esc(t.name)}" loading="lazy" allowfullscreen class="aspect-video w-full"></iframe>`}</div>` : ''}
+        <blockquote class="relative flex-1 text-lg leading-relaxed text-snow/90">${esc(t.quote)}</blockquote>
+        <div class="relative mt-7 flex items-center gap-4 border-t border-slate/20 pt-5">
+          ${avatar(t)}
+          <div class="min-w-0">
             <p class="font-bold">${esc(t.name)}</p>
             <p class="text-sm text-slate">${esc(kind === 'student' ? t.course : [t.company, t.project].filter(Boolean).join(' · '))}</p>
           </div>
+          ${t.logo ? `<img src="${u(t.logo)}" alt="${esc(t.company || '')} logo" class="ml-auto h-8 max-w-24 object-contain" loading="lazy" />` : ''}
         </div>
       </li>`;
     const empty = () => `
-      <li class="flex h-full flex-col rounded-3xl border border-dashed border-slate/50 bg-ink/40 p-7">
-        <span aria-hidden="true" class="text-5xl leading-none font-black text-slate/40">“</span>
-        <p class="mt-2 flex-1">${ph(kind === 'student' ? 'Student testimonial' : 'Client testimonial')}</p>
-        <div class="mt-6 space-y-2 border-t border-slate/20 pt-5">
-          <p>${ph(kind === 'student' ? 'Student name' : 'Client name')}</p>
-          <p>${ph(kind === 'student' ? 'Course' : 'Company & project')}</p>
+      <li class="relative flex h-full flex-col overflow-hidden rounded-3xl border border-dashed border-slate/50 bg-ink/40 p-7 transition duration-300 hover:border-wine/70">
+        <span aria-hidden="true" class="pointer-events-none absolute -top-3 right-5 text-[8rem] leading-none font-black text-slate/15 select-none">”</span>
+        ${kind === 'student' ? '' : `<div class="relative mb-5 grid aspect-video place-items-center rounded-2xl border border-dashed border-slate/40"><span class="text-center">${ph('Video testimonial', 'optional')}</span></div>`}
+        <p class="relative flex-1">${ph(kind === 'student' ? 'Student feedback' : 'Client feedback')}</p>
+        <div class="relative mt-7 flex items-center gap-4 border-t border-slate/20 pt-5">
+          <span aria-hidden="true" class="grid size-12 shrink-0 place-items-center rounded-full border border-dashed border-slate/50 text-slate">▣</span>
+          <div class="min-w-0 space-y-1.5">
+            <p>${ph(kind === 'student' ? 'Student name' : 'Client name')}</p>
+            <p>${ph(kind === 'student' ? 'Course' : 'Business / brand')}</p>
+          </div>
         </div>
       </li>`;
-    out(`<ul data-stagger class="mx-auto mt-12 grid max-w-6xl gap-5 px-6 md:grid-cols-3">
+    out(`<ul data-stagger class="mx-auto mt-12 grid max-w-6xl gap-5 px-6 md:grid-cols-2 lg:grid-cols-3">
       ${list.length ? list.map(card).join('') : Array.from({ length: slots }, empty).join('')}
     </ul>`);
   };
@@ -739,73 +1016,172 @@
       </div>`).join('')}
     </dl>`);
 
-  /* ---------- Portfolio gallery with category filter ---------- */
+  /* ---------- Portfolio: case studies ---------- */
+  // Every case study tells the story in six steps, with the real screenshots beside it as proof.
+  // Client names, personal details and dates are never shown (proof images are cropped/pixelated first).
+  const STEPS = [['overview', 'Project overview'], ['objective', 'The objective'], ['challenge', 'The challenge'], ['strategy', 'Our strategy'], ['execution', 'Execution'], ['results', 'Results']];
+  const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const asList = (v) => (Array.isArray(v) ? v : v ? [v] : []);
+  const stepBody = (v, key) => {
+    const list = asList(v);
+    if (!list.length) return `<p class="mt-2">${ph('Details', 'to be confirmed')}</p>`;
+    if (list.length === 1 && key !== 'results') return `<p class="mt-2 leading-relaxed text-snow/75">${esc(list[0])}</p>`;
+    return `<ul class="mt-3 space-y-2.5">${list.map((t) => `<li class="flex gap-3 leading-relaxed ${key === 'results' ? 'font-semibold text-snow' : 'text-snow/75'}"><span aria-hidden="true" class="${key === 'results' ? 'text-wine' : 'text-slate'}">${key === 'results' ? '✓' : '→'}</span><span>${esc(t)}</span></li>`).join('')}</ul>`;
+  };
+  const highlightTiles = (p, n = 4) => `
+    <ul class="grid gap-3 ${n > 2 ? 'sm:grid-cols-2 lg:grid-cols-4' : 'grid-cols-2'}">
+      ${(p.highlights || []).slice(0, n).map((h) => `
+      <li class="rounded-2xl border border-wine/60 bg-wine/15 p-5">
+        <p class="text-3xl font-black tracking-tight sm:text-4xl">${esc(h.value)}</p>
+        <p class="mt-1.5 text-sm leading-snug text-snow/70">${esc(h.label)}</p>
+      </li>`).join('')}
+    </ul>`;
+  // Designed charts built from the real numbers in each case (never invented values).
+  const fmtNum = (n) => Number(n).toLocaleString('en-US', { maximumFractionDigits: 2 });
+  const dataVisual = (v) => {
+    if (!v) return '';
+    const head = `<p class="${EYEBROW}">${esc(v.title)}</p>${v.sub ? `<p class="mt-1 text-xs text-snow/50">${esc(v.sub)}</p>` : ''}`;
+    let body = '';
+    if (v.kind === 'funnel') {
+      const max = Math.max(...v.items.map((i) => i.value));
+      body = `<ul class="mt-5 space-y-2.5">${v.items.map((i) => `
+        <li>
+          <div class="mx-auto rounded-xl bg-gradient-to-r from-wine to-slate px-4 py-3 text-center shadow-lg shadow-wine/20" style="width:${Math.max(58, Math.round((i.value / max) * 100))}%">
+            <p class="text-xl font-black tracking-tight">${fmtNum(i.value)}<span class="ml-1.5 text-xs font-semibold text-snow/80">${esc(v.unit || '')}</span></p>
+            <p class="text-xs font-semibold text-snow/85">${esc(i.label)}</p>
+          </div>
+          ${i.note ? `<p class="mt-1.5 text-center text-xs text-snow/50">${esc(i.note)}</p>` : ''}
+        </li>`).join('')}</ul>`;
+    } else if (v.kind === 'return') {
+      body = `<div class="mt-5 space-y-3">
+        <div><div class="flex justify-between text-sm"><span class="text-snow/70">Spent on ads</span><span class="font-bold">${esc(v.spentLabel)}</span></div>
+          <div class="mt-1.5 h-3 rounded-full bg-night/70"><div class="h-full rounded-full bg-slate/70" style="width:${Math.max(6, Math.round(100 / v.back))}%"></div></div></div>
+        <div><div class="flex justify-between text-sm"><span class="text-snow/70">Came back in sales</span><span class="font-bold">${esc(v.backLabel)}</span></div>
+          <div class="mt-1.5 h-3 rounded-full bg-night/70"><div class="h-full rounded-full bg-gradient-to-r from-wine to-slate" style="width:100%"></div></div></div>
+        ${v.note ? `<p class="text-xs text-snow/50">${esc(v.note)}</p>` : ''}
+      </div>`;
+    } else {
+      const max = Math.max(...v.items.map((i) => i.value));
+      body = `<ul class="mt-5 space-y-3.5">${v.items.map((i) => `
+        <li>
+          <div class="flex items-baseline justify-between gap-3 text-sm"><span class="text-snow/75">${esc(i.label)}</span><span class="font-black">${fmtNum(i.value)}<span class="ml-1 text-xs font-semibold text-snow/55">${esc(v.unit || '')}</span></span></div>
+          <div class="mt-1.5 h-2.5 rounded-full bg-night/70"><div class="h-full rounded-full bg-gradient-to-r from-wine to-slate" style="width:${Math.max(4, Math.round((i.value / max) * 100))}%"></div></div>
+          ${i.note ? `<p class="mt-1 text-xs text-snow/45">${esc(i.note)}</p>` : ''}
+        </li>`).join('')}</ul>`;
+    }
+    return `<div class="rounded-2xl border border-slate/30 bg-ink/60 p-5 sm:p-6">${head}${body}${v.footer ? `<p class="mt-5 border-t border-slate/20 pt-3 text-xs leading-relaxed text-snow/50">${esc(v.footer)}</p>` : ''}</div>`;
+  };
+
+  // Source screenshots sit in one consistent frame, as supporting evidence under the designed chart.
+  const proofFigure = (pr, title) => `
+    <li>
+      <div
+         class="block h-full overflow-hidden rounded-xl border border-slate/30 bg-night">
+        <div class="flex items-center gap-1.5 border-b border-slate/20 bg-ink px-3 py-1.5">
+          <span aria-hidden="true" class="size-1.5 rounded-full bg-wine"></span><span aria-hidden="true" class="size-1.5 rounded-full bg-slate/60"></span><span aria-hidden="true" class="size-1.5 rounded-full bg-slate/30"></span>
+          <span class="ml-1.5 truncate text-[10px] font-semibold tracking-[0.18em] text-slate uppercase">${esc(pr.label || 'Meta Ads')}</span>
+        </div>
+        <div class="overflow-hidden bg-night"><img src="${u(pr.src)}" alt="${esc(pr.caption || 'Result screenshot')}" loading="lazy" class="${pr.whole ? 'mx-auto max-h-80 w-auto object-contain' : 'max-h-40 w-full object-cover object-top'}" /></div>
+        ${pr.caption ? `<p class="px-3 py-2.5 text-xs leading-relaxed text-snow/55">${esc(pr.caption)}</p>` : ''}
+      </div>
+    </li>`;
+
+  const caseStudy = (p) => `
+    <article id="${esc(p.id)}" data-spotlight class="${CARD} scroll-mt-28 p-6 sm:p-10">
+      <header>
+        <ul class="flex flex-wrap gap-2">
+          ${[p.type, p.industry, ...(p.services || [])].filter(Boolean).map((t, i) => `<li class="${CHIP} text-xs ${i === 0 ? 'border-wine bg-wine/30 text-snow' : ''}">${esc(t)}</li>`).join('')}
+        </ul>
+        <h3 data-split class="mt-5 max-w-3xl text-3xl font-black tracking-tight sm:text-5xl">${masked(p.title)}</h3>
+        <p class="mt-4 text-sm text-slate">Client: ${esc(p.client || 'Confidential')} · name kept confidential</p>
+      </header>
+      <div class="mt-8">${highlightTiles(p)}</div>
+      <div class="mt-10 grid gap-10 border-t border-slate/20 pt-10 lg:grid-cols-[1.15fr_1fr]">
+        <ol class="relative space-y-8 border-l border-slate/30 pl-8">
+          ${STEPS.map(([key, label], i) => `
+          <li class="relative">
+            <span aria-hidden="true" class="absolute top-0 -left-[2.85rem] grid size-7 place-items-center rounded-full text-xs font-black ring-4 ring-night ${key === 'results' ? 'bg-wine text-snow' : 'bg-ink text-slate border border-slate/40'}">${pad(i + 1)}</span>
+            <h4 class="${EYEBROW}">${label}</h4>
+            ${stepBody(p[key], key)}
+          </li>`).join('')}
+        </ol>
+        <div class="space-y-8">
+          ${(p.visuals || []).map(dataVisual).join('')}
+          <div>
+            <p class="${EYEBROW}">Source screenshots</p>
+            <p class="mt-2 text-sm text-snow/55">Taken straight from the ad accounts. Names, logos and dates are hidden for privacy.</p>
+            <ul class="mt-4 grid gap-3 ${(p.proofs || []).length > 1 ? 'grid-cols-2' : 'max-w-xs'}">${(p.proofs || []).map((pr) => proofFigure(pr, p.title)).join('')}</ul>
+          </div>
+        </div>
+      </div>
+    </article>`;
+
+  const featuredCard = (p) => `
+    <li>
+      <a href="${u('portfolio.html#' + p.id)}" data-spotlight
+         class="group grid h-full gap-8 overflow-hidden rounded-3xl border border-slate/30 bg-ink/70 p-6 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-wine/70 hover:shadow-xl hover:shadow-wine/20 sm:p-8 lg:grid-cols-[1.2fr_1fr] lg:items-center">
+        <div>
+          <p class="${EYEBROW}">${esc(p.type || '')}${p.industry ? ' · ' + esc(p.industry) : ''}</p>
+          <h3 class="mt-3 text-2xl font-black tracking-tight sm:text-4xl">${esc(p.title)}</h3>
+          <div class="mt-6">${highlightTiles(p, 2)}</div>
+          <span class="mt-7 inline-flex items-center gap-1.5 font-semibold text-snow/85 transition group-hover:text-snow">Read the case study <span class="transition-transform duration-300 group-hover:translate-x-1">→</span></span>
+        </div>
+        ${((covers) => covers.length > 1
+          ? `<div class="grid grid-cols-2 gap-3">${covers.slice(0, 2).map((src, i) => `<img src="${u(src)}" alt="" loading="lazy" class="max-h-44 w-full rounded-2xl border border-slate/30 object-cover object-top ${i ? 'mt-8' : ''} aspect-[3/4] transition duration-500 group-hover:scale-[1.02]" />`).join('')}</div>`
+          : covers.length ? `<img src="${u(covers[0])}" alt="" loading="lazy" class="max-h-44 w-full rounded-2xl border border-slate/30 bg-snow object-cover object-top transition duration-500 group-hover:scale-[1.02]" />` : '')(p.cover || (p.proofs || []).map((pr) => pr.src))}
+      </a>
+    </li>`;
+
+  const slot = () => `
+    <li>
+      <article class="flex h-full flex-col overflow-hidden rounded-3xl border border-dashed border-slate/50 bg-ink/40 transition duration-300 hover:border-wine/70">
+        <div class="grid aspect-[4/3] place-items-center border-b border-dashed border-slate/40">${ph('Project screenshots')}</div>
+        <div class="flex-1 space-y-4 p-6">
+          <p>${ph('Project / brand')}</p>
+          ${['Objective', 'Strategy', 'Execution'].map((l) => `<div><p class="${EYEBROW}">${l}</p><p class="mt-1.5">${ph(l)}</p></div>`).join('')}
+          <div class="rounded-2xl border border-dashed border-slate/50 p-4"><p class="${EYEBROW}">Actual results</p><p class="mt-1.5">${ph('Verified results')}</p></div>
+        </div>
+      </article>
+    </li>`;
+
   R.portfolio = ({ featured = false } = {}) => {
-    const projects = featured ? PROJECTS.slice(0, 3) : PROJECTS;
-    const projectCard = (p) => `
-      <li data-category="${esc(p.category)}">
-        <article data-spotlight data-tilt="5" class="group h-full overflow-hidden rounded-3xl border border-slate/30 bg-ink/70 backdrop-blur-xl transition-colors duration-300 hover:border-wine/70">
-          <div class="aspect-[4/3] overflow-hidden bg-night">
-            ${p.images && p.images[0] ? `<img src="${u(p.images[0])}" alt="${esc(p.title)}" loading="lazy" class="size-full object-cover transition duration-700 group-hover:scale-105" />` : `<div class="grid size-full place-items-center">${ph('Project image')}</div>`}
-          </div>
-          <div class="p-6">
-            <p class="${EYEBROW}">${esc(p.category)}${p.industry ? ' · ' + esc(p.industry) : ''}</p>
-            <h3 class="mt-2 text-xl font-bold">${esc(p.title)}</h3>
-            <p class="mt-2 text-sm text-snow/70">${esc(p.description || '')}</p>
-            ${p.services && p.services.length ? `<ul class="mt-4 flex flex-wrap gap-2">${p.services.map((s) => `<li class="${CHIP} text-xs">${esc(s)}</li>`).join('')}</ul>` : ''}
-            ${p.results ? `<p class="mt-4 text-sm font-semibold text-snow">Result: ${esc(p.results)}</p>` : ''}
-          </div>
-        </article>
-      </li>`;
-    const slot = (cat) => `
-      <li data-category="${esc(cat)}">
-        <article class="flex h-full flex-col overflow-hidden rounded-3xl border border-dashed border-slate/50 bg-ink/40 transition duration-300 hover:border-wine/70">
-          <div class="grid aspect-[4/3] place-items-center border-b border-dashed border-slate/40">${ph('Project screenshots')}</div>
-          <div class="space-y-2.5 p-6">
-            <p class="${EYEBROW}">${esc(cat)}</p>
-            <p>${ph('Project title')}</p>
-            <p>${ph('Description, services & results')}</p>
-          </div>
-        </article>
-      </li>`;
-
-    const items = projects.length
-      ? projects.map(projectCard).join('')
-      : (featured ? PORTFOLIO_CATEGORIES.slice(0, 3) : PORTFOLIO_CATEGORIES).map(slot).join('');
-
+    if (featured) {
+      out(PROJECTS.length
+        ? `<ul data-stagger class="mx-auto grid max-w-6xl gap-5 px-6">${PROJECTS.slice(0, 2).map(featuredCard).join('')}</ul>`
+        : `<ul data-stagger class="mx-auto grid max-w-6xl gap-5 px-6 sm:grid-cols-2 lg:grid-cols-3">${Array.from({ length: 3 }, slot).join('')}</ul>`);
+      return;
+    }
+    if (!PROJECTS.length) {
+      out(`<ul data-stagger class="mx-auto grid max-w-6xl gap-5 px-6 sm:grid-cols-2 lg:grid-cols-3">${Array.from({ length: 3 }, slot).join('')}</ul>`);
+      return;
+    }
+    // One section per type of work, in the order the projects are listed.
+    const types = [...new Set(PROJECTS.map((p) => p.type || 'Client work'))];
     out(`
-      <div data-portfolio class="mx-auto max-w-6xl px-6">
-        ${featured ? '' : `
-        <div role="group" aria-label="Filter projects by category" class="flex flex-wrap justify-center gap-2.5 pb-10">
-          ${['All', ...PORTFOLIO_CATEGORIES].map((c, i) => `
-          <button type="button" data-filter="${esc(c)}" aria-pressed="${i === 0}"
-                  class="rounded-full border border-slate/40 bg-ink/60 px-4 py-2 text-sm font-medium text-snow/70 transition duration-300 hover:border-snow/60 hover:text-snow aria-pressed:border-wine aria-pressed:bg-wine aria-pressed:text-snow">${esc(c)}</button>`).join('')}
-        </div>`}
-        <ul data-stagger class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">${items}</ul>
-        <p data-empty hidden class="py-16 text-center text-snow/60">No projects in this category yet.</p>
+      <div class="mx-auto max-w-6xl px-6">
+        ${types.length > 1 ? `
+        <nav aria-label="Types of work" class="flex flex-wrap justify-center gap-2.5 pb-12">
+          ${types.map((t) => `<a href="#work-${slug(t)}" class="${CHIP} transition hover:border-wine hover:bg-wine/20 hover:text-snow">${esc(t)}</a>`).join('')}
+        </nav>` : ''}
+        <div class="space-y-20">
+          ${types.map((t) => {
+            const list = PROJECTS.filter((p) => (p.type || 'Client work') === t);
+            return `
+          <section id="work-${slug(t)}" class="scroll-mt-28" aria-label="${esc(t)}">
+            <div class="mb-8 flex items-end justify-between gap-4 border-b border-slate/20 pb-4">
+              <h2 class="text-2xl font-black tracking-tight sm:text-3xl">${esc(t)}</h2>
+              <p class="text-sm text-slate">${list.length} case ${list.length === 1 ? 'study' : 'studies'}</p>
+            </div>
+            <div class="space-y-10">${list.map(caseStudy).join('')}</div>
+          </section>`;
+          }).join('')}
+        </div>
+        <p class="mx-auto mt-16 max-w-2xl rounded-2xl border border-slate/30 bg-ink/60 px-6 py-5 text-center text-snow/70">
+          We only publish results we can show proof for. New case studies are added as client projects are completed.
+        </p>
       </div>`);
-
-    if (featured || /[?&]prerender\b/.test(location.search)) return;
-    R.portfolioFilters([...document.querySelectorAll('[data-portfolio]')].pop());
   };
 
-  // Category buttons on the Portfolio page. Built pages (data-static) attach them once the page has loaded.
-  R.portfolioFilters = (root) => {
-    root.querySelectorAll('[data-filter]').forEach((b) => b.addEventListener('click', () => {
-      const cat = b.dataset.filter;
-      root.querySelectorAll('[data-filter]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-      let shown = 0;
-      root.querySelectorAll('li[data-category]').forEach((li) => {
-        const show = cat === 'All' || li.dataset.category === cat;
-        if (show && li.hidden) {
-          li.hidden = false;
-          li.animate([{ opacity: 0, transform: 'translateY(16px) scale(0.98)' }, { opacity: 1, transform: 'none' }], { duration: 500, easing: 'cubic-bezier(0.19, 1, 0.22, 1)' });
-        } else if (!show) li.hidden = true;
-        if (show) shown++;
-      });
-      root.querySelector('[data-empty]').hidden = shown > 0;
-    }));
-  };
 
   /* ---------- Gallery placeholders (Content & Creative) ---------- */
   R.mediaSlots = (slots) => out(`
@@ -970,9 +1346,4 @@
     </section>`);
 
   window.R = R;
-  if (document.documentElement.hasAttribute('data-static')) {
-    document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('[data-portfolio]').forEach((root) => {
-      if (root.querySelector('[data-filter]')) R.portfolioFilters(root);
-    }));
-  }
 })();

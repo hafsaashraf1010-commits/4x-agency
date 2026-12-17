@@ -1,25 +1,21 @@
 # 4X Agency
 
-> 4X Agency is a digital growth agency offering performance marketing, social media management, website development, personal branding, content creation, content marketing, creative design and growth consulting, plus practical courses in digital skills. Slogan: “Don’t Think 2X. Think 4X.”
+> 4X Agency is a performance-driven digital growth agency offering performance marketing (including Meta ads management), personal branding, digital marketing strategy, e-commerce growth and IT management & technical support, plus practical courses in digital skills. Slogan: “Don’t Think 2X. Think 4X.”
 
 Founded by Hafsa Ashraf (https://hafsaashraf.co).
 
 ## Services
-- [Performance Marketing](https://4xagency.netlify.app/services.html#performance-marketing): Strategic advertising campaigns designed to reach the right audience, generate leads, and improve business performance.
-- [Social Media Management](https://4xagency.netlify.app/services.html#social-media-management): Helping businesses establish a consistent online presence through strategic content planning, account management, and audience engagement.
-- [Website Development](https://4xagency.netlify.app/services.html#website-development): Building modern, responsive, and user-friendly websites that support business objectives and improve customer experience.
+- [Performance Marketing](https://4xagency.netlify.app/services.html#performance-marketing): Advertising campaigns built around measurable business goals, including full Meta Ads management on Facebook and Instagram, plus Google Ads.
 - [Personal Branding](https://4xagency.netlify.app/services.html#personal-branding): Helping entrepreneurs, professionals, founders, and individuals build a recognizable personal brand through strategic positioning and consistent digital communication.
-- [Content Creation](https://4xagency.netlify.app/services.html#content-creation): Developing creative and engaging content that communicates brand value and captures audience attention.
-- [Content Marketing](https://4xagency.netlify.app/services.html#content-marketing): Building content strategies that attract the right audience, establish trust, generate engagement, and support long-term business growth.
-- [Creative & Design Solutions](https://4xagency.netlify.app/services.html#creative-design): Creating visual identities and digital creatives that help brands communicate effectively and maintain a consistent image.
-- [Business & Growth Consulting](https://4xagency.netlify.app/services.html#growth-consulting): Helping businesses understand their challenges, identify growth opportunities, and develop practical strategies.
+- [Digital Marketing Strategy](https://4xagency.netlify.app/services.html#digital-marketing-strategy): A clear, practical marketing plan built from your business goals, your audience and your market, before any budget is spent.
+- [E-commerce Growth](https://4xagency.netlify.app/services.html#ecommerce-growth): Helping online stores attract the right customers, convert more of their visitors and grow with healthy margins.
+- [IT Management & Technical Support](https://4xagency.netlify.app/services.html#it-management-support): Technical support from our in-house IT developers, so your accounts, website and platforms stay secure and working while you focus on growth.
 
 ## Courses
 - [Digital Marketing](https://4xagency.netlify.app/courses/digital-marketing.html): Learn how digital marketing works in the real business world.
 - [E-commerce & Online Business](https://4xagency.netlify.app/courses/ecommerce.html): Understand how to build and manage an online business.
 - [Personal Branding](https://4xagency.netlify.app/courses/personal-branding.html): Build a strong and recognizable personal brand.
 - [Content Creation & Storytelling](https://4xagency.netlify.app/courses/content-storytelling.html): Create meaningful, engaging and strategic content.
-- [Freelancing & Digital Skills](https://4xagency.netlify.app/courses/freelancing.html): Turn digital skills into professional opportunities.
 
 ## Consultation
 - 30-Minute Consultation: PKR 2,000. Book at https://4xagency.netlify.app/consultation.html
@@ -30,12 +26,10 @@ Founded by Hafsa Ashraf (https://hafsaashraf.co).
 - [Services](https://4xagency.netlify.app/services.html)
 - [Courses & Learning](https://4xagency.netlify.app/courses.html)
 - [Personal Branding](https://4xagency.netlify.app/personal-branding.html)
-- [Content & Creative](https://4xagency.netlify.app/content-creative.html)
 - [Portfolio](https://4xagency.netlify.app/portfolio.html)
 - [Our Process](https://4xagency.netlify.app/process.html)
 - [Tools & Technologies](https://4xagency.netlify.app/tools.html)
 - [Why Choose Us](https://4xagency.netlify.app/why-us.html)
 - [Results](https://4xagency.netlify.app/results.html)
-- [Testimonials](https://4xagency.netlify.app/testimonials.html)
 - [Consultation](https://4xagency.netlify.app/consultation.html)
 - [Contact](https://4xagency.netlify.app/contact.html)

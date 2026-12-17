@@ -18,18 +18,16 @@ Key: ✅ complete · 🟡 built, waiting on your content (clearly labelled "to b
 | E-commerce & Online Business | `courses/ecommerce.html` | ✅ same structure, 5 modules · 🟡 course details | Same as above |
 | Personal Branding (course) | `courses/personal-branding.html` | ✅ same structure, 5 modules · 🟡 course details | Same as above |
 | Content Creation & Storytelling | `courses/content-storytelling.html` | ✅ same structure, 4 modules · 🟡 course details | Same as above |
-| Freelancing & Digital Skills | `courses/freelancing.html` | ✅ same structure, 4 modules · 🟡 course details | Same as above |
 | Personal Branding (service) | `personal-branding.html` | ✅ who it's for, 9 ways we help, 5-step process, CTA | — |
-| Content & Creative | `content-creative.html` | ✅ 10 capabilities, approach · 🟡 6 work-sample slots | Images and videos |
-| Portfolio | `portfolio.html` | ✅ category filter (7 categories), interactive cards · 🟡 project slots | Approved client projects |
+| Portfolio | `portfolio.html` | ✅ case-study cards (objective, strategy, execution, actual results, proof images), 6 categories · 🟡 case-study slots | Approved client projects |
 | Our Process | `process.html` | ✅ 5-step animated timeline | — |
 | Tools & Technologies | `tools.html` | ✅ 12 tools in 4 groups (9 logos, initials for Canva, Photoshop, CapCut) | Optional: logo files for those 3 |
 | Why Choose Us | `why-us.html` | ✅ all 8 reasons | — |
 | Results & Achievements | `results.html` | ✅ "At a glance" facts, highlights · 🟡 5 number slots | Real numbers |
-| Testimonials | `testimonials.html` | 🟡 6 labelled slots | Real client testimonials |
+
 | Consultation | `consultation.html` | ✅ 2 packages (30 min PKR 2,000 · 60 min PKR 3,000), booking form, EasyPaisa & Bank Alfalah cards with copy buttons, screenshot upload, pending-verification flow · 🟡 bookings backend | Connect the Google Sheet backend (see `4x-agency-booking-backend/SETUP.md`) |
 | Contact Us | `contact.html` | ✅ form (name, email, phone, service, message) · 🟡 contact details | Email, phone, socials, form service |
-| Footer (every page) | `site.js` | ✅ logo, description, tagline, links, services, courses, copyright · 🟡 contact & socials | Email, phone, Instagram, LinkedIn, Facebook |
+| Footer (every page) | `site.js` | ✅ logo, description, tagline, links, services, courses, copyright · 🟡 contact & socials | Email, Facebook |
 
 ## Features
 
@@ -45,17 +43,17 @@ Key: ✅ complete · 🟡 built, waiting on your content (clearly labelled "to b
 
 ## Still needed from you (asked one at a time)
 
-1. ⏳ Official contact email
-2. ⏳ Phone number
-3. ⏳ Instagram, LinkedIn, Facebook URLs
+1. ➖ Contact email: none for now, hidden everywhere (18 Dec 2026)
+2. ✅ Phone number: +92 302 4646313 (added 18 Dec 2026)
+3. ⏳ Facebook URL (Instagram added; no LinkedIn profile, so LinkedIn is not shown)
 4. ✅ Form service: FormSubmit connected and activated (13 Dec 2026) for all 4 forms; a test booking arrived with the screenshot attached. Optional: replace the address in `site.js` with FormSubmit's random string to hide it from spam bots.
 4b. ✅ Bookings go through FormSubmit too, with the payment screenshot attached (Google Sheet backend in `4x-agency-booking-backend/` is now optional, not used).
 5. ⏳ Team photos and short bios
 6. ⏳ Course details: duration, format, schedule, fee, certificate, instructor (per course)
-7. ⏳ Approved client projects (title, category, industry, description, screenshots, services, results)
-8. ⏳ Content & creative samples (images/videos)
+7. ⏳ Approved client projects as case studies (brand, category, objective, strategy, execution, actual results, screenshots/proofs)
+8. ➖ Content & Creative page retired (18 Dec 2026): its services were removed; creative samples now go into Portfolio → Creative Work
 9. ⏳ Real numbers for Results
-10. ⏳ Real client testimonials (and student testimonials, if any)
+10. ➖ Client testimonials section and page removed (18 Dec 2026, at your request). Student testimonials on the Courses page stay hidden until real ones are added
 11. ✅ Official logo: browser-tab favicon (transparent ICO + PNG) and Apple/Android home-screen icons (white background). Header and footer show the logo mark: the original in light mode (`images/brand/4x-logo-mark.png`), and in dark mode a reversed version with the black parts in white and the wine X unchanged (`images/brand/4x-logo-mark-reversed.png`, approved 13 Dec 2026). Original kept at `images/4x-logo-original.webp`.
 
 - ✅ Instagram: https://www.instagram.com/4xagency.co/ (13 Dec 2026)

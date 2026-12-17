@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
     logo: { '@type': 'ImageObject', url: BASE + 'images/brand/android-chrome-512x512.png', width: 512, height: 512 },
     image: shareImage,
     slogan: 'Don’t Think 2X. Think 4X.',
-    description: '4X Agency is a digital growth agency offering performance marketing, social media management, website development, personal branding, content creation, content marketing, creative design and growth consulting, plus practical courses in digital skills.',
+    description: '4X Agency is a performance-driven digital growth agency offering performance marketing (including Meta ads management), personal branding, digital marketing strategy, e-commerce growth and IT management & technical support, plus practical courses in digital skills.',
     founder: { '@id': FOUNDER },
     knowsAbout: services.map((s) => s.name),
     employee: (C.TEAM || []).map((m) => ({ '@type': 'Person', name: m.name, jobTitle: m.role })),
@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
   // Dedicated service pages
-  const servicePage = { personalBranding: 'personal-branding', contentCreative: 'content-creation' }[pageKey];
+  const servicePage = { personalBranding: 'personal-branding' }[pageKey];
   const svc = servicePage && services.find((s) => s.id === servicePage);
   if (svc) { graph.push(serviceEntity(svc)); webpage.mainEntity = { '@id': `${BASE}services.html#${svc.id}` }; }
 
