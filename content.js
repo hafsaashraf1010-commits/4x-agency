@@ -206,10 +206,6 @@
      ================================================================= */
   const TEAM = [
     { name: 'Hafsa Ashraf', role: 'Founder', initials: 'HA', photo: 'images/hafsa-ashraf.jpg', bio: '' },
-    { name: 'Laiqa', role: 'Content Strategist', initials: 'L', photo: 'images/team/laiqa.jpg', bio: '' },
-    { name: 'Fatima', role: 'Creative Strategist', initials: 'F', photo: 'images/team/fatima.jpg', bio: '' },
-    { name: 'Hafsa Asif', role: 'Graphic Designer', initials: 'HA', photo: 'images/team/hafsa-asif.jpg', bio: '' },
-    { name: 'Zeeshan', role: 'Marketer', initials: 'Z', photo: 'images/team/zeeshan.jpg', bio: '' },
   ];
 
   /* =================================================================
@@ -953,7 +949,7 @@
   R.team = () => out(`
     <ul data-stagger class="mx-auto mt-12 flex max-w-6xl flex-wrap justify-center gap-5 px-6">
       ${TEAM.map((m) => `
-      <li data-spotlight class="group flex w-full flex-col rounded-3xl border border-slate/30 bg-ink/70 p-6 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-wine/70 hover:shadow-xl hover:shadow-wine/20 sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.84rem)]">
+      <li data-spotlight class="group flex w-full flex-col rounded-3xl border border-slate/30 bg-ink/70 p-6 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-wine/70 hover:shadow-xl hover:shadow-wine/20 ${TEAM.length === 1 ? 'max-w-xs' : 'sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.84rem)]'}">
         <div class="relative aspect-square overflow-hidden rounded-2xl bg-gradient-to-br from-wine/70 to-slate/60">
           ${m.photo
             ? `<img src="${u(m.photo)}" alt="${esc(m.name)}, ${esc(m.role)}" loading="lazy" class="size-full object-cover object-top transition duration-700 group-hover:scale-105" />`
